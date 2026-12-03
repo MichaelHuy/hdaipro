@@ -58,7 +58,7 @@ main() {
   echo "⬇️  Đang tải từ: ${DOWNLOAD_URL}"
   if ! curl -fL --progress-bar "$DOWNLOAD_URL" -o "$TMP_DIR/app.zip"; then
     if [ "$TARGET_ARCH" = "x64" ]; then
-      echo "❌ Bản cài đặt macOS chip Intel (x64) hiện đang tạm ngưng phát hành trong phiên bản này (hiện hỗ trợ Mac Apple Silicon M1–M4 & Windows 10/11)."
+      echo "❌ Bản cài đặt macOS chip Intel (x64) hiện đang tạm ngưng phát hành trong phiên bản này (hiện hỗ trợ Mac Apple Silicon từ M1 trở lên & Windows 10/11)."
       echo "   Xem chi tiết các bản cài đặt tại: https://github.com/${REPO}/releases/latest"
     fi
     exit 1
