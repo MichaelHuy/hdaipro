@@ -1,83 +1,153 @@
-# 🚀 HDAIPro Studio — AI Video Maker & Audio Studio
+<div align="center">
 
-**Phiên bản mới nhất:** `v0.1.0` • **Ngày phát hành:** `2026-11-28`  
-**Trang chủ chính thức:** [vitinhhoangduc.com/download](https://vitinhhoangduc.com/download) • **Bảng giá & Gói dịch vụ:** [vitinhhoangduc.com/pricing](https://vitinhhoangduc.com/pricing)
+<img src="https://vitinhhoangduc.com/images/desktop/hdaipro-icon.png" alt="HDAIPro Studio Logo" width="96" height="96" />
 
-> **Lưu ý Bản quyền Thương mại:** Kho lưu trữ này là **Cổng Phân Phối Bộ Cài Đặt & Thông Báo Phiên Bản Chính Thức** của phần mềm thương mại **HDAIPro Studio** do **Vi Tính Hoàng Đức** phát triển và sở hữu bản quyền. Kho này chỉ cung cấp gói cài đặt nhị phân đã đóng gói bảo mật, mã băm xác thực toàn vẹn `SHA-256` và tài liệu hướng dẫn cho khách hàng — không công khai mã nguồn sản phẩm.
+# HDAIPro Studio
+
+**Phần mềm Sản xuất Video Ngắn Viral 9:16, Phòng Thu Giọng Đọc AI VieNeu 48kHz & Xưởng Phim Đa Tập trên macOS & Windows**
+
+<kbd>Phiên bản: v0.1.1</kbd> &nbsp; <kbd>Phát hành: 2026-12-03</kbd> &nbsp; <kbd>macOS Apple Silicon (M1+)</kbd> &nbsp; <kbd>Windows 10/11 (64-bit)</kbd> &nbsp; <kbd>SHA-256 Verified</kbd>
+
+[**📥 Tải Tự Động Theo Máy**](https://vitinhhoangduc.com/download) • [**💎 Bảng Giá & Gói Dịch Vụ**](https://vitinhhoangduc.com/pricing) • [**📋 Nhật Ký Phiên Bản**](./CHANGELOG.md) • [**🛡️ Xác Thực SHA-256**](./SECURITY.md)
+
+<br />
+
+<img src="https://vitinhhoangduc.com/images/desktop/hdaipro-hero-video-studio.png" alt="Giao diện HDAIPro Studio — NoVoice Video Chữ Động Viral 9:16 & Live Preview" width="100%" />
+
+<sub><em>Giao diện thực tế <strong>HDAIPro Studio v0.1.1</strong> — Tích hợp động cơ giọng đọc <strong>VieNeu-TTS 48kHz Offline</strong> &amp; kết xuất phần cứng GPU Metal / CUDA.</em></sub>
+
+</div>
 
 ---
 
-## 📥 Tải Xuống Phiên Bản Chính Thức (`v0.1.0`)
+> **Lưu ý Bản quyền Thương mại:** Kho lưu trữ này là **Cổng Phân Phối Bộ Cài Đặt & Thông Báo Phiên Bản Chính Thức** của phần mềm thương mại **HDAIPro Studio** do **CÔNG TY TNHH DỊCH VỤ PHẦN MỀM HOÀNG ĐỨC** (thương hiệu **Vi Tính Hoàng Đức** • MST: `4300924754`) phát triển và sở hữu bản quyền. Kho này chỉ cung cấp gói cài đặt nhị phân đã đóng gói bảo mật, mã băm xác thực toàn vẹn `SHA-256` và tài liệu hướng dẫn cho khách hàng — không công khai mã nguồn sản phẩm.
+
+---
+
+## 📥 Tải Xuống Phiên Bản Chính Thức (`v0.1.1`)
 
 Bạn có thể tải trực tiếp gói cài đặt phù hợp với máy tính của mình từ bảng dưới đây hoặc sử dụng [Trang Tải Tự Động Nhận Diện Hệ Điều Hành](https://vitinhhoangduc.com/download):
 
 | Hệ Điều Hành / Kiến Trúc | Gói Cài Đặt Trực Tiếp | Ghi Chú Khuyên Dùng |
 | :--- | :--- | :--- |
-| 🍏 **macOS (Apple Silicon M1 / M2 / M3 / M4)** | [**Tải HDAIPro-Studio-mac-arm64.dmg**](https://github.com/MichaelHuy/hdaipro/releases/latest/download/HDAIPro-Studio-mac-arm64.dmg) | Tối ưu phần cứng GPU Metal tốc độ cao |
+| 🪟 **Windows 10 / 11 (64-bit Installer)** | [**Tải HDAIPro-Studio-win-x64.exe**](https://github.com/MichaelHuy/hdaipro/releases/latest/download/HDAIPro-Studio-win-x64.exe) | Trình cài đặt chuẩn NSIS hỗ trợ cập nhật tự động |
+| 📦 **Windows 10 / 11 (Bản nén ZIP)** | [Tải HDAIPro-Studio-win-x64.zip](https://github.com/MichaelHuy/hdaipro/releases/latest/download/HDAIPro-Studio-win-x64.zip) | Dành cho máy hạn chế quyền cài đặt |
+| 🍏 **macOS (Apple Silicon · từ M1 trở lên)** | [**Tải HDAIPro-Studio-mac-arm64.dmg**](https://github.com/MichaelHuy/hdaipro/releases/latest/download/HDAIPro-Studio-mac-arm64.dmg) | Tối ưu phần cứng GPU Metal tốc độ cao |
 <!-- Khi mở lại Mac Intel trên GitHub Actions, bỏ comment dòng dưới:
 | 💻 **macOS (Chip Intel Core i5 / i7 / i9)** | [**Tải HDAIPro-Studio-mac-x64.dmg**](https://github.com/MichaelHuy/hdaipro/releases/latest/download/HDAIPro-Studio-mac-x64.dmg) | Dành cho các dòng Mac chip Intel 64-bit |
 -->
-| 🪟 **Windows 10 / 11 (64-bit Installer)** | [**Tải HDAIPro-Studio-win-x64.exe**](https://github.com/MichaelHuy/hdaipro/releases/latest/download/HDAIPro-Studio-win-x64.exe) | Trình cài đặt chuẩn NSIS hỗ trợ cập nhật tự động |
-| 📦 **Windows 10 / 11 (Bản nén ZIP)** | [Tải HDAIPro-Studio-win-x64.zip](https://github.com/MichaelHuy/hdaipro/releases/latest/download/HDAIPro-Studio-win-x64.zip) | Dành cho máy hạn chế quyền cài đặt |
 
-> ℹ️ *Phiên bản macOS Intel (`x64`) và Linux Desktop tạm ngưng phát hành trong giai đoạn hiện tại để tập trung tối ưu trải nghiệm cho macOS Apple Silicon (`M1–M4`) và Windows 10/11.*
+> ℹ️ *Phiên bản macOS Intel (`x64`) và Linux Desktop tạm ngưng phát hành trong giai đoạn hiện tại để tập trung tối ưu trải nghiệm cho Windows 10/11 và macOS Apple Silicon (`từ M1 trở lên`).*
 
 🔗 **Xem toàn bộ lịch sử phiên bản & mã băm xác thực:** [Danh sách Releases](https://github.com/MichaelHuy/hdaipro/releases) • [CHANGELOG.md](./CHANGELOG.md) • [SHA256SUMS.txt](https://github.com/MichaelHuy/hdaipro/releases/latest/download/SHA256SUMS.txt)
 
 ---
 
-## ⚡ Cài Đặt & Cập Nhật Nhanh 1 Dòng Lệnh Trên macOS
+## 🛠️ Hướng Dẫn Mở Bộ Cài Lần Đầu (Windows 10/11 & macOS)
 
-Trên macOS 13 / 14 / 15+, để cài đặt mới hoặc nâng cấp nhanh lên phiên bản mới nhất và **tự động gỡ cảnh báo Gatekeeper**, mở ứng dụng **Terminal** và dán lệnh sau:
+### 🪟 Trên Windows 10 / 11 — 3 thao tác mở bộ cài lần đầu trong 10 giây
 
-```bash
-curl -fsSL https://raw.githubusercontent.com/MichaelHuy/hdaipro/main/install.sh | bash
-```
+Do bộ cài `HDAIPro-Studio-win-x64.exe` phát hành miễn phí trực tiếp từ GitHub Releases chính thức (cài gọn trong thư mục người dùng không đòi quyền Quản trị viên Admin và công khai mã toàn vẹn `SHA-256`), ở lần tải và mở đầu tiên bạn thực hiện theo **3 bước ngắn** (**1 lần duy nhất** lúc cài đặt):
 
-Trình cài đặt sẽ tự động nhận diện chip Apple Silicon (`arm64`) hoặc Intel (`x64`), đối chiếu mã băm an toàn `SHA-256`, cài đặt vào `/Applications/HDAIPro Studio.app` và khởi chạy ứng dụng.
+1. **Trên thanh tải xuống Microsoft Edge / Chrome (nếu hỏi xác nhận):** Bấm biểu tượng dấu 3 chấm `⋯` cạnh tên tệp `HDAIPro-Studio-win-x64.exe` ở góc phải trình duyệt → chọn **Giữ (`Keep`)** → **Hiển thị thêm (`Show more`)** → **Vẫn giữ (`Keep anyway`)**.
+2. **Mở khóa hộp thoại xanh Windows SmartScreen (nếu xuất hiện `"Windows protected your PC"` / *"Windows đã bảo vệ PC của bạn"*):**
 
----
+| Bước | Giao Diện Windows Tiếng Anh | Giao Diện Windows Tiếng Việt | Thao Tác Thực Hiện |
+| :--- | :--- | :--- | :--- |
+| **Bước 1 / 2** | Nhấn chữ gạch chân **`More info`** | Nhấn chữ gạch chân **`Thông tin thêm`** | Nằm ngay bên dưới dòng mô tả cảnh báo ở góc trái (khoan bấm nút *Don't run* / *Không chạy*). |
+| **Bước 2 / 2** | Nhấn nút **`Run anyway`** | Nhấn nút **`Vẫn chạy`** | Sau khi tên tệp `HDAIPro-Studio-win-x64.exe` hiện ra, nhấn nút ở góc dưới để mở trình cài đặt bình thường. |
 
-## ✨ Điểm Nổi Bật Của HDAIPro Studio
+3. **Hoàn tất cài đặt & Đăng nhập miễn phí:** Nhấn **`Install`** → **`Finish`** để tự mở ứng dụng và tạo biểu tượng ngoài màn hình Desktop, sau đó bấm **Đăng Nhập Bằng Trình Duyệt Web** (hoặc tạo tài khoản miễn phí `0đ`, dùng chung tối đa trên 3 máy tính).
 
-1. **AI Video Studio & NoVoice Viral Studio:** Biên tập kịch bản đa chiều, tự động dàn cảnh Storyboard, đồng bộ phụ đề chữ động và xuất video dọc `9:16` sắc nét chuẩn TikTok, Reels, YouTube Shorts ngay trên phần cứng máy trạm cá nhân.
-2. **Audio Maker & Giọng Đọc AI Tự Nhiên (48kHz):** Tích hợp hệ sinh thái tổng hợp giọng đọc tiếng Việt & đa ngôn ngữ chất lượng phòng thu, hỗ trợ sản xuất sách nói và thuyết minh thời lượng dài.
-3. **Veo 3 Cinema Studio:** Quy trình tiền kỳ kịch bản điện ảnh, đồng nhất nhân vật và ghép nối phim tự động.
-4. **Tự Động Cập Nhật Thông Minh (Smart Auto-Update):** Tự động kiểm tra và tải ngầm bản nâng cấp mới khi máy rảnh, không làm gián đoạn quá trình xuất video của bạn.
+> 💡 **Xem hình mô phỏng hộp thoại xanh trực quan 2 bước:** Truy cập trực tiếp mục hướng dẫn có hình minh họa song ngữ trên trang tải chính thức tại [Trang Hướng Dẫn Mở Windows SmartScreen](https://vitinhhoangduc.com/download#windows-smartscreen-guide). Các lần mở **HDAIPro Studio** tiếp theo từ màn hình Desktop hoặc Start Menu sẽ vào thẳng ứng dụng ngay lập tức.
 
----
+### 🍏 Trên macOS 13 / 14 / 15+ — Cài nhanh 1 dòng lệnh hoặc kéo `.dmg`
 
-## 🛠️ Hướng Dẫn Mở Ứng Dụng Lần Đầu
-
-### Trên Windows 10 / 11 (SmartScreen)
-Nếu Windows hiển thị hộp thoại màu xanh *"Windows protected your PC"*:
-1. Nhấn vào dòng chữ **More info** (Thông tin thêm).
-2. Nhấn nút **Run anyway** (Vẫn chạy) để bắt đầu cài đặt.
-
-### Trên macOS (Nếu cài thủ công qua tệp `.dmg`)
-Sau khi kéo **HDAIPro Studio** vào thư mục `Applications`, nếu macOS báo không thể mở do ứng dụng tải từ Internet, hãy chạy lệnh sau trong **Terminal**:
-```bash
-xattr -cr "/Applications/HDAIPro Studio.app"
-```
+* **Cách 1 (Khuyên dùng — Cài đặt & tự động gỡ Gatekeeper bằng 1 dòng lệnh):** Mở ứng dụng **Terminal** và dán lệnh sau:
+  ```bash
+  curl -fsSL https://raw.githubusercontent.com/MichaelHuy/hdaipro/main/install.sh | bash
+  ```
+  Trình cài đặt sẽ tự động nhận diện chip Apple Silicon (`arm64`), đối chiếu mã băm an toàn `SHA-256`, cài đặt vào `/Applications/HDAIPro Studio.app` và khởi chạy ứng dụng.
+* **Cách 2 (Nếu đã tải thủ công tệp `.dmg`):** Kéo **HDAIPro Studio** vào thư mục `Applications` (lưu ý: toàn bộ FFmpeg & Remotion đã đóng gói sẵn, bạn **không cần cài đặt Xcode Command Line Tools ~2 GB**). Nếu macOS hiện cảnh báo Gatekeeper, vào **System Settings → Privacy & Security → Open Anyway** hoặc chạy lệnh sau trong **Terminal**:
+  ```bash
+  xattr -cr "/Applications/HDAIPro Studio.app"
+  ```
 
 ---
 
-## 💻 Cấu Hình Hệ Thống Khuyến Nghị
+## 📸 Khám Phá Các Phân Hệ Chủ Lực Trên HDAIPro Studio
 
-| Thành Phần | Cấu Hình Tối Thiểu | Cấu Hình Khuyến Nghị |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://vitinhhoangduc.com/images/desktop/hdaipro-vieneu-tts-48khz.png" alt="Phòng Thu Giọng Đọc AI VieNeu 48kHz" width="100%" />
+      <br />
+      <strong>🎙️ Phòng Thu Giọng Đọc AI VieNeu 48kHz (0đ API)</strong>
+      <p>Tổng hợp đơn thoại &amp; hội thoại phân vai đa vùng miền Bắc – Trung – Nam ngay trên GPU/CPU cục bộ, hỗ trợ chèn thẻ cảm xúc tự nhiên (<code>[cười]</code>, <code>[thở dài]</code>, <code>[hắng giọng]</code>).</p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://vitinhhoangduc.com/images/desktop/hdaipro-film-veo3-studio.png" alt="Xưởng Phim Đa Tập & Veo 3 Cinema Studio" width="100%" />
+      <br />
+      <strong>🎞️ Xưởng Phim Đa Tập &amp; Veo 3 Cinema Studio</strong>
+      <p>Quản lý dự án phim dài tập theo hồi kịch, khóa đồng nhất ngoại hình nhân vật bằng UUID, hòa âm 3 lớp chuẩn điện ảnh và kết xuất Master MP4 1080p.</p>
+    </td>
+  </tr>
+</table>
+
+> 💡 **Hệ sinh thái tích hợp sẵn trong 1 ứng dụng:** Ngoài **NoVoice Video Chữ Động Viral (`9:16`)** (ảnh tổng quan phía trên), **Phòng Thu VieNeu `48kHz`** và **Xưởng Phim Đa Tập**, bộ công cụ còn tích hợp **Video Bán Hàng Shopee & Affiliate `9:16`**, **Tạo Video Từ Audio**, **Đội 14 Bot AI (Hermes)** và **Trung Tâm Quản Lý Đa Kênh**.
+
+---
+
+## ✨ Điểm Nổi Bật & Kích Hoạt VieNeu-TTS 48kHz Offline 1-Click
+
+1. **Kết Xuất Video Phần Cứng Cục Bộ (Zero Cloud Queue):** Render trực tiếp chuẩn màu `H.264 / YUV420p` bằng GPU Apple Metal (`M1+`) và NVIDIA CUDA mà không phải chờ hàng đợi đám mây.
+2. **Phòng Thu VieNeu-TTS v3 Turbo 48kHz & OmniVoice 1-Click:** Sau khi mở ứng dụng, vào mục **Cài Đặt → Động Cơ Giọng Đọc Cục Bộ** và nhấn **1-Click Install** để tải mô hình giọng đọc tiếng Việt chạy 100% offline không tốn phí API (xem hướng dẫn chi tiết trên trang tải chính thức [vitinhhoangduc.com/download](https://vitinhhoangduc.com/download)).
+3. **Đồng Bộ Hệ Sinh Thái Web & Desktop:** Đăng nhập chung tài khoản với [vitinhhoangduc.com](https://vitinhhoangduc.com), đồng bộ kho mẫu kịch bản, Brand Kit kênh và lịch xuất bản đa nền tảng.
+4. **Cập Nhật Tự Động & Bảo Vệ Toàn Vẹn:** Tự động kiểm tra bản nâng cấp mới khi máy rảnh, khóa bảo mật **Electron Fuses** và đối chiếu mã băm `SHA-256` / `SHA-512` trước khi cập nhật.
+
+---
+
+## 📦 Bảng Tóm Tắt Requirement Cài Đặt (3 Tầng Rõ Ràng)
+
+Hệ sinh thái được phân tách thành **3 tầng** để bạn chỉ cài đúng thành phần phục vụ nhu cầu thực tế (xem bộ lọc tương tác trực tiếp tại [Bản Đồ Requirement Cài Đặt 3 Tầng](https://vitinhhoangduc.com/download#tong-quan-cai-dat)):
+
+| Phân Tầng | Thành Phần Cài Đặt | Dung Lượng | Hệ Điều Hành | Dùng Cho Tính Năng Nào & Lưu Ý Quan Trọng |
+| :--- | :--- | :--- | :--- | :--- |
+| **Tầng 1 · Có sẵn 100%** | **FFmpeg, FFprobe, Remotion GPU 60fps, Phông chữ Việt (`Be Vietnam Pro`, `Inter`, `Montserrat`) & Edge-TTS** | `0 MB` tải thêm (nằm trong bộ cài `~150 MB`) | Windows & macOS | Dựng ngay **NoVoice Studio**, **Video Bán Hàng**, **Video Studio** và xuất MP4 ngay phút đầu tiên mà chưa cần cài Python. |
+| **Tầng 2 · Gói nền HĐH** | **Python 3.12.10 (64-bit chính chủ `python.org`)** | `~25 MB` bộ cài (`~100 MB` sau cài) | Windows & macOS | Cần khi bật giọng đọc Offline **VieNeu 48kHz** hoặc **OmniVoice** (chỉ dùng bản `3.10 – 3.13`, tránh `3.14`; trên Windows nhớ tích ô `Add python.exe to PATH`). |
+| **Tầng 2 · Gói nền HĐH** | **Microsoft Visual C++ Redistributable 2015–2022 (x64)** | `~14 MB` (`vc_redist.x64.exe`) | Windows 10/11 64-bit | Cần trên máy mới cài lại Windows sạch để chạy mượt thực thi C++ `whisper-cli.exe` và `onnxruntime` (ngăn triệt để lỗi thiếu `VCRUNTIME140.dll` mã `0xC0000135`). |
+| **Tầng 2 · Gói nền HĐH** | **Google Chrome** (hoặc Brave / Microsoft Edge có sẵn) | Sẵn có trên đa số máy | Windows & macOS | Mở **Chrome Đồng Hành Sạch 50/50** kết nối Google Flow (**Xưởng Phim Đa Tập**) và **Đăng nháp TikTok / Facebook Reels** qua hồ sơ trình duyệt cô lập. |
+| **Tầng 2 · Tùy chọn GPU** | **NVIDIA Driver (`>= 551.61`)** | Theo hãng GPU | Windows có GPU NVIDIA rời | Chỉ dành cho PC / Laptop có card rời GTX/RTX (`>= 3 GB VRAM`) để mở khóa mã hóa **NVENC** và tăng tốc **CUDA ~50×**. Máy văn phòng card onboard bỏ qua. |
+| **Tầng 3 · 1 chạm trong App** | **VieNeu-TTS v3 Turbo (`:8111`)** | `~1.25 GB` model + `~0.45 GB` venv | Windows & macOS | 25 giọng tiếng Việt 3 miền 48kHz + sao chép giọng mẫu 3–8 giây 100% Offline (nhấn *Allow access* nếu Windows Firewall hỏi `python.exe` lần đầu). |
+| **Tầng 3 · 1 chạm trong App** | **Whisper Offline ASR (`Audio2Video`)** | `181 MB` (Small Q5) / `547 MB` (Turbo Q5) | Windows & macOS | Tự tách phụ đề từ file MP3/WAV dài 60+ phút; trên Windows tự tải `whisper-cli.exe` + `Silero VAD` không bắt buộc Python, trên Mac Apple Silicon (`M1+`) hỗ trợ `mlx_whisper` (Python 3.12) & `whisper.cpp`. |
+| **Tầng 3 · 1 chạm nâng cao** | **OmniVoice Multilingual Clone (`:8112`)** | `~3.5 GB` model + `~2.5 GB` venv | Máy từ `16 GB+` RAM | Sao chép màu giọng đa ngôn ngữ (15+ thứ tiếng); trên Windows có GPU NVIDIA, nút *1-Click Install* tự động nhận card và cài sẵn PyTorch `cu124`. |
+
+### Chuẩn Bị Nhanh Theo 3 Mức Nhu Cầu Sử Dụng
+
+* **Mức 1 · Cơ bản (Dựng ngay 0 phần mềm phụ):** RAM `8 GB` • Ổ cứng trống `2 GB` → Chỉ cài duy nhất **HDAIPro Studio (`~150 MB`)**.
+* **Mức 2 · Phổ thông Khuyên dùng (90% người dùng):** RAM `8 GB – 16 GB` • Ổ cứng trống `8 GB – 10 GB` → **HDAIPro Studio** + **Python 3.12.10** + **VC++ x64** (trên Windows mới) + **Google Chrome** + tải 1 chạm **VieNeu (`1.25 GB`)** & **Whisper (`181–547 MB`)**.
+* **Mức 3 · Chuyên sâu Studio 4K & Đa ngôn ngữ:** RAM `16 GB – 32 GB+` • Ổ cứng trống `20 GB – 30 GB NVMe` → Bổ sung thêm gói **OmniVoice (`~6.0 GB` cả môi trường PyTorch)** + **NVIDIA Driver CUDA**.
+
+---
+
+## 💻 Cấu Hình Phần Cứng Khuyến Nghị
+
+| Thành Phần | Cấu Hình Tối Thiểu | Cấu Hình Khuyến Nghị (AI Offline 48kHz + Render 1080p/4K) |
 | :--- | :--- | :--- |
-| **Hệ điều hành** | macOS 13+, Windows 10 64-bit | macOS 14/15+ (Apple Silicon), Windows 11 64-bit |
-| **Vi xử lý (CPU)** | Apple M1 / Intel Core i5 (4 nhân) | Apple M2/M3/M4 / Intel Core i7 hoặc AMD Ryzen 7 |
-| **Bộ nhớ RAM** | 8 GB | 16 GB trở lên |
-| **Ổ cứng trống** | 5 GB SSD | 20 GB NVMe SSD trở lên |
+| **Hệ điều hành** | macOS 13+, Windows 10 64-bit (`21H2+`) | macOS 14/15+ (Apple Silicon), Windows 11 64-bit |
+| **Vi xử lý (CPU / GPU)** | Apple M1 / Intel Core i5 hoặc AMD Ryzen 5 | Apple M2/M3/M4/M5+ / Intel Core i7 hoặc AMD Ryzen 7 + NVIDIA RTX GPU |
+| **Bộ nhớ RAM** | 8 GB | 16 GB – 32 GB trở lên |
+| **Ổ cứng trống** | 8 GB – 10 GB SSD (VieNeu + Whisper ASR) | 20 GB – 30 GB NVMe SSD trở lên (thêm OmniVoice & cache video) |
 
 ---
 
-## 📞 Hỗ Trợ Khách Hàng & Bản Quyền
+## 🏢 Thông Tin Pháp Lý, Hỗ Trợ Kỹ Thuật & Bản Quyền
 
-* **Đơn vị phát triển:** Vi Tính Hoàng Đức
-* **Địa chỉ:** 459 Phạm Văn Đồng, Phường 13, Quận Bình Thạnh, TP. Hồ Chí Minh
-* **Hotline / Zalo hỗ trợ:** `0833 535 385`
-* **Email:** `admin@vitinhhoangduc.com`
-* **Website:** [https://vitinhhoangduc.com](https://vitinhhoangduc.com)
+* **Đơn vị chủ quản & Sở hữu bản quyền:** **CÔNG TY TNHH DỊCH VỤ PHẦN MỀM HOÀNG ĐỨC** (*HOANG DUC SOFTWARE SERVICES CO., LTD*) — Thương hiệu: **Vi Tính Hoàng Đức**
+* **Mã số doanh nghiệp (MST):** `4300924754` (Cấp ngày `08/02/2026`)
+* **Người đại diện pháp luật:** Giám đốc **Lê Công Huy**
+* **Trụ sở chính:** `459 Phạm Văn Đồng, Xã Mộ Đức, Tỉnh Quảng Ngãi, Việt Nam`
+* **Hotline / Zalo hỗ trợ 24/7:** `0833 535 385`
+* **Email kỹ thuật & bản quyền:** `admin@vitinhhoangduc.com`
+* **Website chính thức:** [https://vitinhhoangduc.com](https://vitinhhoangduc.com) • **Trang tải & Hướng dẫn:** [https://vitinhhoangduc.com/download](https://vitinhhoangduc.com/download)
 * **Giấy phép sử dụng:** Phần mềm thương mại độc quyền — xem chi tiết tại [LICENSE.md](./LICENSE.md) và chính sách xác thực an toàn tại [SECURITY.md](./SECURITY.md).
