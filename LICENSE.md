@@ -20,6 +20,7 @@ Vi Tính Hoàng Đức cấp cho người dùng cá nhân và doanh nghiệp có
 Mọi dự án video, kịch bản, tệp âm thanh và nội dung sáng tạo do khách hàng tạo ra bằng HDAIPro Studio thuộc quyền sở hữu của khách hàng. Phần mềm lưu trữ dự án trực tiếp trên thiết bị của người dùng.
 
 ## 4. Liên Hệ Pháp Lý & Bản Quyền
-* **Đơn vị chủ quản:** Vi Tính Hoàng Đức
-* **Địa chỉ:** 459 Phạm Văn Đồng, Phường 13, Quận Bình Thạnh, TP. Hồ Chí Minh
-* **Email:** `admin@vitinhhoangduc.com` • **Hotline:** `0833 535 385`
+* **Đơn vị chủ quản:** CÔNG TY TNHH DỊCH VỤ PHẦN MỀM HOÀNG ĐỨC (`HOANG DUC SOFTWARE SERVICES CO., LTD` • Thương hiệu: Vi Tính Hoàng Đức • MST: `4300924754`)
+* **Người đại diện pháp luật:** Giám đốc Lê Công Huy
+* **Trụ sở chính:** 459 Phạm Văn Đồng, Xã Mộ Đức, Tỉnh Quảng Ngãi, Việt Nam
+* **Email:** `admin@vitinhhoangduc.com` • **Hotline / Zalo:** `0833 535 385`
