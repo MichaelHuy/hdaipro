@@ -6,6 +6,16 @@ Tài liệu này ghi nhận các tính năng mới, cải tiến hiệu năng v�
 
 ---
 
+## [v1.0.0] — 2026-12-06
+
+### ✨ Điểm Mới Nổi Bật Trong Phiên Bản Chính Thức v1.0.0
+
+- **Lấy Công Thức Từ Video Mẫu (Quét Nhịp Dựng 0 Credit & Nhận Diện Phụ Đề 2 Tầng):** Phân tích trực tiếp nhịp cắt cảnh, cấu trúc 3 giây mở màn và đọc chữ trên khung hình ngay trên thiết bị của bạn mà không cần tải video nặng lên máy chủ; hỗ trợ tái tạo kịch bản mới theo 2 chế độ (*Nhân Bản Công Thức Sạch* an toàn bản quyền hoặc *Việt Hóa & Biến Đổi Đa Chiều*) và đẩy nhanh câu lệnh tạo cảnh sang cửa sổ Google Flow đồng hành.
+- **Trạm Ghép Video Chuyên Nghiệp v3.0 (Nhân Bản Biến Thể Mở Màn, Xuất Phụ Đề Rời `.srt` & Ảnh Bìa 3:4):** Hỗ trợ ghép siêu tốc 28 định dạng video và hình ảnh chuyển động Ken Burns mượt mà, nhân bản hàng loạt biến thể mở màn (Hook A/B Batch), bổ sung chuyển cảnh lật trang 3D cùng 17 hiệu ứng chuyển cảnh bắt mắt, phối tự động hơn 72 tiếng động và hơn 31 bản nhạc nền nén âm theo lời thoại, đồng thời tự động xuất kèm tệp phụ đề rời `.srt` chuẩn UTF-8 và ảnh bìa sắc nét chuẩn khung lưới 3:4.
+- **Tạo Video Từ Audio Nâng Cao & Xưởng Thiết Kế Mở Màn 4 Giây Đầu v2.1:** Bổ sung bàn dựng phi tuyến tính trực quan kèm cảnh báo nhịp độ giữ chân người xem, cho phép tạo nhanh 5 phương án mở màn ấn tượng với 8 bộ mẫu điện ảnh Việt hóa hoạt động hoàn toàn ngoại tuyến và xuất thử đoạn mở màn 4 giây thực tế miễn phí trước khi kết xuất trọn bộ.
+- **Phòng Thu Giọng Đọc AI Mở Rộng & Hòa Âm Sử Thi *Hào Khí Tiên Phong* (-14 LUFS):** Bổ sung chất giọng sử thi hào sảng *Hào Khí Tiên Phong* cho bàn trộn phim tài liệu 4 lớp cùng 12 sắc thái giọng nữ VieNeu tự nhiên đồng bộ toàn hệ thống, kết hợp trọn bộ 28 phông chữ tiếng Việt chuẩn dấu 100% và phụ đề Karaoke động không vỡ nét.
+- **Hỗ Trợ Toàn Diện 4 Hệ Điều Hành (macOS Silicon M1+, macOS Intel, Windows 10/11 & Linux 64-bit):** Phát hành đầy đủ bộ cài đặt chính thức cho macOS Apple Silicon (M1+), macOS Intel (x64), Windows 10 / 11 (64-bit) và Linux Desktop (`.deb` / `.AppImage`), nạp thông minh kho âm thanh và nhạc nền theo nhu cầu giúp giữ bộ cài gọn nhẹ chỉ khoảng 150 MB, tích hợp Bác Sĩ Hệ Thống 3 Tầng và nâng cấp tự động liền mạch.
+
 ## [v0.1.1] — 2026-12-02
 
 ### ✨ Điểm Mới Nổi Bật Trong Phiên Bản v0.1.1
