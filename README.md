@@ -4,9 +4,9 @@
 
 # HDAIPro Studio
 
-**Phần mềm Sản xuất Video Ngắn Viral 9:16, Phòng Thu Giọng Đọc AI VieNeu 48kHz & Xưởng Phim Đa Tập trên macOS & Windows**
+**Phần mềm Sản xuất Video Ngắn Viral 9:16, Phòng Thu Giọng Đọc AI VieNeu 48kHz & Xưởng Phim Đa Tập trên Windows, macOS & Linux**
 
-<kbd>Phiên bản: v0.1.1</kbd> &nbsp; <kbd>Phát hành: 2026-12-03</kbd> &nbsp; <kbd>macOS Apple Silicon (M1+)</kbd> &nbsp; <kbd>Windows 10/11 (64-bit)</kbd> &nbsp; <kbd>SHA-256 Verified</kbd>
+<kbd>Phiên bản: v1.0.0</kbd> &nbsp; <kbd>Phát hành: 2026-12-06</kbd> &nbsp; <kbd>macOS Silicon (M1+) & Intel (x64)</kbd> &nbsp; <kbd>Windows 10/11 (64-bit)</kbd> &nbsp; <kbd>Linux 64-bit (.deb / .AppImage)</kbd> &nbsp; <kbd>SHA-256 Verified</kbd>
 
 [**📥 Tải Tự Động Theo Máy**](https://vitinhhoangduc.com/download) • [**💎 Bảng Giá & Gói Dịch Vụ**](https://vitinhhoangduc.com/pricing) • [**📋 Nhật Ký Phiên Bản**](./CHANGELOG.md) • [**🛡️ Xác Thực SHA-256**](./SECURITY.md)
 
@@ -14,7 +14,7 @@
 
 <img src="https://vitinhhoangduc.com/images/desktop/hdaipro-hero-video-studio.png" alt="Giao diện HDAIPro Studio — NoVoice Video Chữ Động Viral 9:16 & Live Preview" width="100%" />
 
-<sub><em>Giao diện thực tế <strong>HDAIPro Studio v0.1.1</strong> — Tích hợp động cơ giọng đọc <strong>VieNeu-TTS 48kHz Offline</strong> &amp; kết xuất phần cứng GPU Metal / CUDA.</em></sub>
+<sub><em>Giao diện thực tế <strong>HDAIPro Studio v1.0.0</strong> — Tích hợp động cơ giọng đọc <strong>VieNeu-TTS 48kHz Offline</strong> &amp; kết xuất phần cứng GPU Metal / CUDA.</em></sub>
 
 </div>
 
@@ -24,26 +24,22 @@
 
 ---
 
-## 📥 Tải Xuống Phiên Bản Chính Thức (`v0.1.1`)
+## 📥 Tải Xuống Phiên Bản Chính Thức (`v1.0.0`)
 
 Bạn có thể tải trực tiếp gói cài đặt phù hợp với máy tính của mình từ bảng dưới đây hoặc sử dụng [Trang Tải Tự Động Nhận Diện Hệ Điều Hành](https://vitinhhoangduc.com/download):
 
 | Hệ Điều Hành / Kiến Trúc | Gói Cài Đặt Trực Tiếp | Ghi Chú Khuyên Dùng |
 | :--- | :--- | :--- |
 | 🪟 **Windows 10 / 11 (64-bit Installer)** | [**Tải HDAIPro-Studio-win-x64.exe**](https://github.com/MichaelHuy/hdaipro/releases/latest/download/HDAIPro-Studio-win-x64.exe) | Trình cài đặt chuẩn NSIS hỗ trợ cập nhật tự động |
-| 📦 **Windows 10 / 11 (Bản nén ZIP)** | [Tải HDAIPro-Studio-win-x64.zip](https://github.com/MichaelHuy/hdaipro/releases/latest/download/HDAIPro-Studio-win-x64.zip) | Dành cho máy hạn chế quyền cài đặt |
 | 🍏 **macOS (Apple Silicon · từ M1 trở lên)** | [**Tải HDAIPro-Studio-mac-arm64.dmg**](https://github.com/MichaelHuy/hdaipro/releases/latest/download/HDAIPro-Studio-mac-arm64.dmg) | Tối ưu phần cứng GPU Metal tốc độ cao |
-<!-- Khi mở lại Mac Intel trên GitHub Actions, bỏ comment dòng dưới:
-| 💻 **macOS (Chip Intel Core i5 / i7 / i9)** | [**Tải HDAIPro-Studio-mac-x64.dmg**](https://github.com/MichaelHuy/hdaipro/releases/latest/download/HDAIPro-Studio-mac-x64.dmg) | Dành cho các dòng Mac chip Intel 64-bit |
--->
-
-> ℹ️ *Phiên bản macOS Intel (`x64`) và Linux Desktop tạm ngưng phát hành trong giai đoạn hiện tại để tập trung tối ưu trải nghiệm cho Windows 10/11 và macOS Apple Silicon (`từ M1 trở lên`).*
+| 💻 **macOS (Chip Intel Core i5 / i7 / i9)** | [**Tải HDAIPro-Studio-mac-x64.dmg**](https://github.com/MichaelHuy/hdaipro/releases/latest/download/HDAIPro-Studio-mac-x64.dmg) | Dành cho MacBook / iMac chip Intel 64-bit (macOS 13+) |
+| 🐧 **Linux Desktop (Ubuntu / Debian / Mint 64-bit)** | [**Tải .deb**](https://github.com/MichaelHuy/hdaipro/releases/latest/download/HDAIPro-Studio-linux-x64.deb) • [**Tải .AppImage**](https://github.com/MichaelHuy/hdaipro/releases/latest/download/HDAIPro-Studio-linux-x64.AppImage) | Gói `.deb` cài đặt chuẩn APT hoặc `.AppImage` chạy ngay |
 
 🔗 **Xem toàn bộ lịch sử phiên bản & mã băm xác thực:** [Danh sách Releases](https://github.com/MichaelHuy/hdaipro/releases) • [CHANGELOG.md](./CHANGELOG.md) • [SHA256SUMS.txt](https://github.com/MichaelHuy/hdaipro/releases/latest/download/SHA256SUMS.txt)
 
 ---
 
-## 🛠️ Hướng Dẫn Mở Bộ Cài Lần Đầu (Windows 10/11 & macOS)
+## 🛠️ Hướng Dẫn Mở Bộ Cài Lần Đầu (Windows 10/11, macOS & Linux)
 
 ### 🪟 Trên Windows 10 / 11 — 3 thao tác mở bộ cài lần đầu trong 10 giây
 
@@ -67,11 +63,16 @@ Do bộ cài `HDAIPro-Studio-win-x64.exe` phát hành miễn phí trực tiếp 
   ```bash
   curl -fsSL https://raw.githubusercontent.com/MichaelHuy/hdaipro/main/install.sh | bash
   ```
-  Trình cài đặt sẽ tự động nhận diện chip Apple Silicon (`arm64`), đối chiếu mã băm an toàn `SHA-256`, cài đặt vào `/Applications/HDAIPro Studio.app` và khởi chạy ứng dụng.
+  Trình cài đặt sẽ tự động nhận diện kiến trúc máy Mac — Apple Silicon (`arm64`) hoặc Intel (`x64`) — đối chiếu mã băm an toàn `SHA-256`, cài đặt vào `/Applications/HDAIPro Studio.app` và khởi chạy ứng dụng.
 * **Cách 2 (Nếu đã tải thủ công tệp `.dmg`):** Kéo **HDAIPro Studio** vào thư mục `Applications` (lưu ý: toàn bộ FFmpeg & Remotion đã đóng gói sẵn, bạn **không cần cài đặt Xcode Command Line Tools ~2 GB**). Nếu macOS hiện cảnh báo Gatekeeper, vào **System Settings → Privacy & Security → Open Anyway** hoặc chạy lệnh sau trong **Terminal**:
   ```bash
   xattr -cr "/Applications/HDAIPro Studio.app"
   ```
+
+### 🐧 Trên Linux Desktop (Ubuntu 22.04+ / Debian 12+ / Linux Mint 64-bit)
+
+* **Cách 1 (Khuyên dùng trên Ubuntu / Debian / Mint — gói `.deb`):** Cài đặt bằng `sudo apt update && sudo apt install -y ./HDAIPro-Studio-linux-x64.deb` để tự động đồng bộ thư viện hệ thống và tạo biểu tượng trong trình đơn ứng dụng.
+* **Cách 2 (Chạy độc lập — gói `.AppImage`):** Cấp quyền thực thi cho `HDAIPro-Studio-linux-x64.AppImage` rồi mở trực tiếp. Trên Ubuntu 24.04+, cài thêm `libfuse2t64` nếu thiếu FUSE v2 (hoặc ưu tiên dùng gói `.deb`).
 
 ---
 
@@ -134,7 +135,7 @@ Hệ sinh thái được phân tách thành **3 tầng** để bạn chỉ cài 
 
 | Thành Phần | Cấu Hình Tối Thiểu | Cấu Hình Khuyến Nghị (AI Offline 48kHz + Render 1080p/4K) |
 | :--- | :--- | :--- |
-| **Hệ điều hành** | macOS 13+, Windows 10 64-bit (`21H2+`) | macOS 14/15+ (Apple Silicon), Windows 11 64-bit |
+| **Hệ điều hành** | macOS 13+ (`arm64` / `x64`), Windows 10 64-bit (`21H2+`), Ubuntu 22.04+ (`x64`) | macOS 14/15+ (Apple Silicon), Windows 11 64-bit, Ubuntu 24.04 LTS |
 | **Vi xử lý (CPU / GPU)** | Apple M1 / Intel Core i5 hoặc AMD Ryzen 5 | Apple M2/M3/M4/M5+ / Intel Core i7 hoặc AMD Ryzen 7 + NVIDIA RTX GPU |
 | **Bộ nhớ RAM** | 8 GB | 16 GB – 32 GB trở lên |
 | **Ổ cứng trống** | 8 GB – 10 GB SSD (VieNeu + Whisper ASR) | 20 GB – 30 GB NVMe SSD trở lên (thêm OmniVoice & cache video) |
