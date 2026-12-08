@@ -15,7 +15,7 @@ main() {
   local INSTALL_DIR="/Applications"
   local TARGET_APP="${INSTALL_DIR}/${APP_NAME}.app"
 
-  if [ "$(uname -s)" != "Darwin" ]; then
+  if [ "$(uname -s)" != "Darwin" ] && [ "${HDAIPRO_VERIFY_ONLY:-0}" != "1" ]; then
     echo "❌ Script này chỉ dành cho macOS. Vui lòng tải bản Windows/Linux tại:"
     echo "   https://github.com/${REPO}/releases/latest"
     exit 1
@@ -29,7 +29,17 @@ main() {
   fi
 
   local TARGET_ARCH
-  if [ "$ARCH" = "arm64" ]; then
+  if [ -n "${HDAIPRO_TARGET_ARCH:-}" ]; then
+    case "${HDAIPRO_TARGET_ARCH}" in
+      arm64|x64)
+        TARGET_ARCH="${HDAIPRO_TARGET_ARCH}"
+        ;;
+      *)
+        echo "❌ Kiến trúc mục tiêu không hợp lệ: ${HDAIPRO_TARGET_ARCH}"
+        exit 1
+        ;;
+    esac
+  elif [ "$ARCH" = "arm64" ] || [ "$ARCH" = "aarch64" ]; then
     TARGET_ARCH="arm64"
   else
     TARGET_ARCH="x64"
@@ -52,7 +62,7 @@ main() {
       exit 1
     fi
   else
-    RELEASE_TAG="v1.0.0"
+    RELEASE_TAG="v1.0.1"
   fi
 
   local DOWNLOAD_BASE="${HDAIPRO_RELEASE_DOWNLOAD_BASE:-https://github.com/${REPO}/releases/download/${RELEASE_TAG}}"
@@ -98,7 +108,14 @@ main() {
   fi
 
   local ACTUAL_SHA256
-  ACTUAL_SHA256="$(shasum -a 256 "$TMP_DIR/app.zip" | awk '{print $1}' | tr '[:upper:]' '[:lower:]')"
+  if command -v shasum >/dev/null 2>&1; then
+    ACTUAL_SHA256="$(shasum -a 256 "$TMP_DIR/app.zip" | awk '{print $1}' | tr '[:upper:]' '[:lower:]')"
+  elif command -v sha256sum >/dev/null 2>&1; then
+    ACTUAL_SHA256="$(sha256sum "$TMP_DIR/app.zip" | awk '{print $1}' | tr '[:upper:]' '[:lower:]')"
+  else
+    echo "❌ LỖI BẢO MẬT (Fail-Closed): Không tìm thấy shasum hoặc sha256sum để xác thực gói cài đặt."
+    exit 1
+  fi
   if [ "$ACTUAL_SHA256" != "$EXPECTED_SHA256" ]; then
     echo "❌ LỖI BẢO MẬT: Mã băm SHA-256 không khớp với bản phát hành chính thức!"
     echo "   Kỳ vọng : ${EXPECTED_SHA256}"
