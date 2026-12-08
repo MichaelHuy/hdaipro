@@ -18,20 +18,25 @@ Tuyệt đối không tải bộ cài từ các trang chia sẻ phần mềm kh�
 
 Mỗi phiên bản phát hành đều đi kèm tệp **`SHA256SUMS.txt`** chứa mã băm mật mã học của từng gói cài đặt. Bạn có thể tự kiểm tra trước khi mở bộ cài:
 
-### Trên macOS
+### Trên macOS (Apple Silicon M1+ & Intel x64)
 Mở **Terminal** tại thư mục chứa tệp vừa tải về và chạy:
 ```bash
-shasum -a 256 HDAIPro-Studio-mac-arm64.dmg
+shasum -a 256 ~/Downloads/HDAIPro-Studio-mac-arm64.dmg
+# Hoặc đối với bản Mac chip Intel:
+shasum -a 256 ~/Downloads/HDAIPro-Studio-mac-x64.dmg
 ```
 
-### Trên Windows (PowerShell / Command Prompt)
+### Trên Windows 10 / 11 (PowerShell)
 ```powershell
-CertUtil -hashfile HDAIPro-Studio-win-x64.exe SHA256
+Get-FileHash "$HOME\Downloads\HDAIPro-Studio-win-x64.exe" -Algorithm SHA256
+# Hoặc dùng lệnh truyền thống trên Command Prompt:
+CertUtil -hashfile "$HOME\Downloads\HDAIPro-Studio-win-x64.exe" SHA256
 ```
 
-### Trên Linux
+### Trên Linux (Ubuntu / Debian `.deb` & `.AppImage`)
 ```bash
-sha256sum HDAIPro-Studio-linux-x64.AppImage
+sha256sum ~/Downloads/HDAIPro-Studio-linux-x64.deb
+sha256sum ~/Downloads/HDAIPro-Studio-linux-x64.AppImage
 ```
 
 Đối chiếu chuỗi 64 ký tự hiện ra với dòng tương ứng trong tệp [`SHA256SUMS.txt`](https://github.com/MichaelHuy/hdaipro/releases/latest/download/SHA256SUMS.txt). Nếu trùng khớp 100%, tệp cài đặt của bạn hoàn toàn nguyên bản từ hệ thống đóng gói tự động của Vi Tính Hoàng Đức.
