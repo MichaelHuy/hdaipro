@@ -6,7 +6,7 @@
 
 **Phần mềm Sản xuất Video Ngắn Viral 9:16, Phòng Thu Giọng Đọc AI VieNeu 48kHz & Xưởng Phim Đa Tập trên Windows, macOS & Linux**
 
-<kbd>Phiên bản: v1.0.0</kbd> &nbsp; <kbd>Phát hành: 2026-12-06</kbd> &nbsp; <kbd>macOS Silicon (M1+) & Intel (x64)</kbd> &nbsp; <kbd>Windows 10/11 (64-bit)</kbd> &nbsp; <kbd>Linux 64-bit (.deb / .AppImage)</kbd> &nbsp; <kbd>SHA-256 Verified</kbd>
+<kbd>Phiên bản: v1.0.1</kbd> &nbsp; <kbd>Phát hành: 2026-12-08</kbd> &nbsp; <kbd>macOS Silicon (M1+) & Intel (x64)</kbd> &nbsp; <kbd>Windows 10/11 (64-bit)</kbd> &nbsp; <kbd>Linux 64-bit (.deb / .AppImage)</kbd> &nbsp; <kbd>SHA-256 Verified</kbd>
 
 [**📥 Tải Tự Động Theo Máy**](https://vitinhhoangduc.com/download) • [**💎 Bảng Giá & Gói Dịch Vụ**](https://vitinhhoangduc.com/pricing) • [**📋 Nhật Ký Phiên Bản**](./CHANGELOG.md) • [**🛡️ Xác Thực SHA-256**](./SECURITY.md)
 
@@ -14,7 +14,7 @@
 
 <img src="https://vitinhhoangduc.com/images/desktop/hdaipro-hero-video-studio.png" alt="Giao diện HDAIPro Studio — NoVoice Video Chữ Động Viral 9:16 & Live Preview" width="100%" />
 
-<sub><em>Giao diện thực tế <strong>HDAIPro Studio v1.0.0</strong> — Tích hợp động cơ giọng đọc <strong>VieNeu-TTS 48kHz Offline</strong> &amp; kết xuất phần cứng GPU Metal / CUDA.</em></sub>
+<sub><em>Giao diện thực tế <strong>HDAIPro Studio v1.0.1</strong> — Tích hợp động cơ giọng đọc <strong>VieNeu-TTS 48kHz Offline</strong> &amp; kết xuất phần cứng GPU Metal / CUDA.</em></sub>
 
 </div>
 
@@ -24,7 +24,7 @@
 
 ---
 
-## 📥 Tải Xuống Phiên Bản Chính Thức (`v1.0.0`)
+## 📥 Tải Xuống Phiên Bản Chính Thức (`v1.0.1`)
 
 Bạn có thể tải trực tiếp gói cài đặt phù hợp với máy tính của mình từ bảng dưới đây hoặc sử dụng [Trang Tải Tự Động Nhận Diện Hệ Điều Hành](https://vitinhhoangduc.com/download):
 
@@ -99,12 +99,13 @@ Do bộ cài `HDAIPro-Studio-win-x64.exe` phát hành miễn phí trực tiếp 
 
 ---
 
-## ✨ Điểm Nổi Bật & Kích Hoạt VieNeu-TTS 48kHz Offline 1-Click
+## ✨ Điểm Nổi Bật Trong Bản Chính Thức v1.0.1 & Kích Hoạt AI 1 Chạm
 
-1. **Kết Xuất Video Phần Cứng Cục Bộ (Zero Cloud Queue):** Render trực tiếp chuẩn màu `H.264 / YUV420p` bằng GPU Apple Metal (`M1+`) và NVIDIA CUDA mà không phải chờ hàng đợi đám mây.
-2. **Phòng Thu VieNeu-TTS v3 Turbo 48kHz & OmniVoice 1-Click:** Sau khi mở ứng dụng, vào mục **Cài Đặt → Động Cơ Giọng Đọc Cục Bộ** và nhấn **1-Click Install** để tải mô hình giọng đọc tiếng Việt chạy 100% offline không tốn phí API (xem hướng dẫn chi tiết trên trang tải chính thức [vitinhhoangduc.com/download](https://vitinhhoangduc.com/download)).
-3. **Đồng Bộ Hệ Sinh Thái Web & Desktop:** Đăng nhập chung tài khoản với [vitinhhoangduc.com](https://vitinhhoangduc.com), đồng bộ kho mẫu kịch bản, Brand Kit kênh và lịch xuất bản đa nền tảng.
-4. **Cập Nhật Tự Động & Bảo Vệ Toàn Vẹn:** Tự động kiểm tra bản nâng cấp mới khi máy rảnh, khóa bảo mật **Electron Fuses** và đối chiếu mã băm `SHA-256` / `SHA-512` trước khi cập nhật.
+1. **Kết Xuất Video Phần Cứng Cục Bộ (Zero Cloud Queue):** Render trực tiếp chuẩn màu `H.264 / YUV420p` bằng GPU Apple Metal (`M1+`) và NVIDIA CUDA trên cả 4 hệ điều hành mà không tốn Credit đám mây.
+2. **Phòng Thu Kép VieNeu-TTS v3 Turbo 48kHz Offline & Kho Giọng Vbee Studio:** Chạy **VieNeu 48kHz** 100% offline hoàn toàn miễn phí, hoặc khám phá **Kho Giọng Vbee Studio** với gợi ý thể loại `0ms`, nghe thử nhanh `5 giây` bản phối sử thi 4 lớp (`-14 LUFS`), quy đổi minh bạch `1 Credit = 1.100 điểm` và miễn phí `0 Credit` khi gắn Token Vbee cá nhân.
+3. **Đồng Bộ Hai Chiều Web & Ủy Quyền OAuth 2.0 1 Chạm:** Kết nối trực tiếp YouTube Shorts & Facebook Reels bằng 1 chạm, bàn giao nháp TikTok cô lập hồ sơ trình duyệt và nhân bản lịch phát sóng sang nhiều kênh vệ tinh.
+4. **Lấy Công Thức Video Mẫu (`0 Credit`) & Trạm Ghép Video v3.0:** Phân tích nhịp dựng ngay trên máy, ghép siêu tốc 28 định dạng kèm nhân bản biến thể mở màn (Hook A/B Batch), xuất phụ đề rời `.srt` và ảnh bìa lưới `3:4`.
+5. **Cập Nhật Tự Động & Bảo Vệ Toàn Vẹn:** Tự động kiểm tra bản nâng cấp mới khi máy rảnh, khóa bảo mật **Electron Fuses** và đối chiếu mã băm `SHA-256` / `SHA-512` trước khi cập nhật.
 
 ---
 
@@ -114,13 +115,13 @@ Hệ sinh thái được phân tách thành **3 tầng** để bạn chỉ cài 
 
 | Phân Tầng | Thành Phần Cài Đặt | Dung Lượng | Hệ Điều Hành | Dùng Cho Tính Năng Nào & Lưu Ý Quan Trọng |
 | :--- | :--- | :--- | :--- | :--- |
-| **Tầng 1 · Có sẵn 100%** | **FFmpeg, FFprobe, Remotion GPU 60fps, Phông chữ Việt (`Be Vietnam Pro`, `Inter`, `Montserrat`) & Edge-TTS** | `0 MB` tải thêm (nằm trong bộ cài `~150 MB`) | Windows & macOS | Dựng ngay **NoVoice Studio**, **Video Bán Hàng**, **Video Studio** và xuất MP4 ngay phút đầu tiên mà chưa cần cài Python. |
-| **Tầng 2 · Gói nền HĐH** | **Python 3.12.10 (64-bit chính chủ `python.org`)** | `~25 MB` bộ cài (`~100 MB` sau cài) | Windows & macOS | Cần khi bật giọng đọc Offline **VieNeu 48kHz** hoặc **OmniVoice** (chỉ dùng bản `3.10 – 3.13`, tránh `3.14`; trên Windows nhớ tích ô `Add python.exe to PATH`). |
+| **Tầng 1 · Có sẵn 100%** | **FFmpeg, FFprobe, Remotion GPU 60fps, Phông chữ Việt (`Be Vietnam Pro`, `Inter`, `Montserrat`) & Edge-TTS** | `0 MB` tải thêm (nằm trong bộ cài `~152–188 MB`) | Windows, macOS & Linux | Dựng ngay **NoVoice Studio**, **Video Bán Hàng**, **Video Studio**, **Vbee Studio** và xuất MP4 ngay phút đầu tiên mà chưa cần cài Python. |
+| **Tầng 2 · Gói nền HĐH** | **Python 3.12.10 (64-bit chính chủ `python.org` / `python3-venv`)** | `~25 MB` bộ cài (`~100 MB` sau cài) | Windows, macOS & Linux | Cần khi bật giọng đọc Offline **VieNeu 48kHz** hoặc **OmniVoice** (chỉ dùng bản `3.10 – 3.13`, tránh `3.14`; trên Windows nhớ tích ô `Add python.exe to PATH`, trên Ubuntu cài `python3-venv`). |
 | **Tầng 2 · Gói nền HĐH** | **Microsoft Visual C++ Redistributable 2015–2022 (x64)** | `~14 MB` (`vc_redist.x64.exe`) | Windows 10/11 64-bit | Cần trên máy mới cài lại Windows sạch để chạy mượt thực thi C++ `whisper-cli.exe` và `onnxruntime` (ngăn triệt để lỗi thiếu `VCRUNTIME140.dll` mã `0xC0000135`). |
-| **Tầng 2 · Gói nền HĐH** | **Google Chrome** (hoặc Brave / Microsoft Edge có sẵn) | Sẵn có trên đa số máy | Windows & macOS | Mở **Chrome Đồng Hành Sạch 50/50** kết nối Google Flow (**Xưởng Phim Đa Tập**) và **Đăng nháp TikTok / Facebook Reels** qua hồ sơ trình duyệt cô lập. |
-| **Tầng 2 · Tùy chọn GPU** | **NVIDIA Driver (`>= 551.61`)** | Theo hãng GPU | Windows có GPU NVIDIA rời | Chỉ dành cho PC / Laptop có card rời GTX/RTX (`>= 3 GB VRAM`) để mở khóa mã hóa **NVENC** và tăng tốc **CUDA ~50×**. Máy văn phòng card onboard bỏ qua. |
-| **Tầng 3 · 1 chạm trong App** | **VieNeu-TTS v3 Turbo (`:8111`)** | `~1.25 GB` model + `~0.45 GB` venv | Windows & macOS | 25 giọng tiếng Việt 3 miền 48kHz + sao chép giọng mẫu 3–8 giây 100% Offline (nhấn *Allow access* nếu Windows Firewall hỏi `python.exe` lần đầu). |
-| **Tầng 3 · 1 chạm trong App** | **Whisper Offline ASR (`Audio2Video`)** | `181 MB` (Small Q5) / `547 MB` (Turbo Q5) | Windows & macOS | Tự tách phụ đề từ file MP3/WAV dài 60+ phút; trên Windows tự tải `whisper-cli.exe` + `Silero VAD` không bắt buộc Python, trên Mac Apple Silicon (`M1+`) hỗ trợ `mlx_whisper` (Python 3.12) & `whisper.cpp`. |
+| **Tầng 2 · Gói nền HĐH** | **Google Chrome** (hoặc Brave / Microsoft Edge có sẵn) | Sẵn có trên đa số máy | Windows, macOS & Linux | Mở **Chrome Đồng Hành Sạch 50/50** kết nối Google Flow (**Xưởng Phim Đa Tập**) và **Đăng nháp TikTok / Facebook Reels** qua hồ sơ trình duyệt cô lập. |
+| **Tầng 2 · Tùy chọn GPU** | **NVIDIA Driver (`>= 551.61`)** | Theo hãng GPU | Windows & Linux có GPU NVIDIA rời | Chỉ dành cho PC / Laptop có card rời GTX/RTX (`>= 3 GB VRAM`) để mở khóa mã hóa **NVENC** và tăng tốc **CUDA ~50×**. Máy văn phòng card onboard bỏ qua. |
+| **Tầng 3 · 1 chạm trong App** | **VieNeu-TTS v3 Turbo (`:8111`)** | `~1.25 GB` model + `~0.45 GB` venv | Windows, macOS & Linux | 25 giọng tiếng Việt 3 miền 48kHz + sao chép giọng mẫu 3–8 giây 100% Offline (nhấn *Allow access* nếu Windows Firewall hỏi `python.exe` lần đầu). |
+| **Tầng 3 · 1 chạm trong App** | **Whisper Offline ASR (`Audio2Video`)** | `181 MB` (Small Q5) / `547 MB` (Turbo Q5) | Windows, macOS & Linux | Tự tách phụ đề từ file MP3/WAV dài 60+ phút; trên Windows tự tải `whisper-cli.exe` + `Silero VAD` không bắt buộc Python, trên Mac Apple Silicon (`M1+`) hỗ trợ `mlx_whisper` (Python 3.12) & `whisper.cpp`. |
 | **Tầng 3 · 1 chạm nâng cao** | **OmniVoice Multilingual Clone (`:8112`)** | `~3.5 GB` model + `~2.5 GB` venv | Máy từ `16 GB+` RAM | Sao chép màu giọng đa ngôn ngữ (15+ thứ tiếng); trên Windows có GPU NVIDIA, nút *1-Click Install* tự động nhận card và cài sẵn PyTorch `cu124`. |
 
 ### Chuẩn Bị Nhanh Theo 3 Mức Nhu Cầu Sử Dụng
