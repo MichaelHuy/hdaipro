@@ -6,6 +6,16 @@ Tài liệu này ghi nhận các tính năng mới, cải tiến hiệu năng v�
 
 ---
 
+## [v1.0.2] — 2026-12-11
+
+### ✨ Điểm Mới Nổi Bật Trong Bản Cập Nhật v1.0.2
+
+- **Trạm Kết Nối Trợ Lý AI Cục Bộ 1 Chạm (`0 Credit`) & Hoàn Tác Chỉnh Sửa Tức Thì:** Hỗ trợ kết nối nhanh các công cụ trợ lý AI quen thuộc ngay trên máy tính cá nhân với 35 tác vụ điều khiển xưởng dựng video tự động nhận diện khung cảnh và dự án đang mở; tích hợp bảng đối chiếu nội dung Trước / Sau trực quan kèm nút **Hoàn Tác 1 Chạm** ngay trên giao diện Studio và cơ chế bảo vệ hạn mức điểm an toàn ngay cả khi đường truyền mạng chập chờn.
+- **Chỉnh Sửa Kéo-Thả Trực Tiếp Trên Khung Xem Trước & Bố Cục Hướng Dẫn Phần Mềm Chuyên Dụng:** Cho phép chạm, kéo và căn chỉnh vị trí khung hình trực tiếp ngay trên màn hình Live Preview mà không cần nhập tọa độ thủ công; bổ sung mẫu khung hình hướng dẫn thao tác ứng dụng sắc nét chuẩn vùng an toàn `9:16` (chế độ dọc cao và toàn màn hình) cùng bộ gợi ý 3 góc triển khai kịch bản đa chiều trong NoVoice Studio.
+- **Kho Nhạc Nền Cá Nhân Tự Chủ Bản Quyền & Cá Nhân Hóa Bộ Nhận Diện Thương Hiệu Kênh:** Nạp và quản lý kho nhạc nền riêng ngay trên máy tính cá nhân, đồng bộ mượt mà vào kho dự án mà không lo xung đột bản quyền âm thanh khi đăng tải lên mạng xã hội; lưu trữ độc lập các Bộ Nhận Diện Thương Hiệu (bảng màu, phông chữ, phong cách phụ đề) theo từng tài khoản và từng kênh nội dung.
+- **Tăng Tốc Phản Hồi Giao Diện Mượt Mà & Tự Động Phục Hồi Tệp Dự Án Trên Cả 4 Phân Hệ:** Tách riêng luồng xử lý dữ liệu nền và kiểm chứng tệp dung lượng lớn sang tiến trình độc lập giúp thao tác chuyển cảnh luôn mượt mà ở 60 khung hình/giây, tự động thu hồi bộ nhớ đệm đa phương tiện khi mở nhiều dự án liên tiếp và bổ sung cơ chế lưu dự phòng tự phục hồi chống hỏng dữ liệu khi mất điện đột ngột trên cả 4 xưởng dựng.
+- **Gia Cố Khóa Toàn Vẹn Ứng Dụng & Nâng Cấp Tự Động Ổn Định Trên 4 Hệ Điều Hành:** Tối ưu hóa trình phát nháp và xuất video ngang `16:9` trong Tạo Video Từ Audio, tự động ẩn thông tin định danh cá nhân khi xuất nhật ký hỗ trợ kỹ thuật và đồng bộ bộ cài đặt gọn nhẹ trên cả **4 nền tảng**: **macOS Apple Silicon (M1+)**, **macOS Intel (x64)**, **Windows 10 / 11 (64-bit)** và **Linux Desktop (`.deb` / `.AppImage`)**.
+
 ## [v1.0.1] — 2026-12-08
 
 ### ✨ Điểm Mới Nổi Bật Trong Bản Cập Nhật v1.0.1
