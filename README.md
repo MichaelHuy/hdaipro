@@ -6,7 +6,7 @@
 
 **Phần mềm Sản xuất Video Ngắn Viral 9:16, Phòng Thu Giọng Đọc AI VieNeu 48kHz & Xưởng Phim Đa Tập trên Windows, macOS & Linux**
 
-<kbd>Phiên bản: v1.0.1</kbd> &nbsp; <kbd>Phát hành: 2026-12-08</kbd> &nbsp; <kbd>macOS Silicon (M1+) & Intel (x64)</kbd> &nbsp; <kbd>Windows 10/11 (64-bit)</kbd> &nbsp; <kbd>Linux 64-bit (.deb / .AppImage)</kbd> &nbsp; <kbd>SHA-256 Verified</kbd>
+<kbd>Phiên bản: v1.0.2</kbd> &nbsp; <kbd>Phát hành: 2026-12-11</kbd> &nbsp; <kbd>macOS Silicon (M1+) & Intel (x64)</kbd> &nbsp; <kbd>Windows 10/11 (64-bit)</kbd> &nbsp; <kbd>Linux 64-bit (.deb / .AppImage)</kbd> &nbsp; <kbd>SHA-256 Verified</kbd>
 
 [**📥 Tải Tự Động Theo Máy**](https://vitinhhoangduc.com/download) • [**💎 Bảng Giá & Gói Dịch Vụ**](https://vitinhhoangduc.com/pricing) • [**📋 Nhật Ký Phiên Bản**](./CHANGELOG.md) • [**🛡️ Xác Thực SHA-256**](./SECURITY.md)
 
@@ -14,7 +14,7 @@
 
 <img src="https://vitinhhoangduc.com/images/desktop/hdaipro-hero-video-studio.png" alt="Giao diện HDAIPro Studio — NoVoice Video Chữ Động Viral 9:16 & Live Preview" width="100%" />
 
-<sub><em>Giao diện thực tế <strong>HDAIPro Studio v1.0.1</strong> — Tích hợp động cơ giọng đọc <strong>VieNeu-TTS 48kHz Offline</strong> &amp; kết xuất phần cứng GPU Metal / CUDA.</em></sub>
+<sub><em>Giao diện thực tế <strong>HDAIPro Studio v1.0.2</strong> — Tích hợp động cơ giọng đọc <strong>VieNeu-TTS 48kHz Offline</strong> &amp; kết xuất phần cứng GPU Metal / CUDA.</em></sub>
 
 </div>
 
@@ -24,7 +24,7 @@
 
 ---
 
-## 📥 Tải Xuống Phiên Bản Chính Thức (`v1.0.1`)
+## 📥 Tải Xuống Phiên Bản Chính Thức (`v1.0.2`)
 
 Bạn có thể tải trực tiếp gói cài đặt phù hợp với máy tính của mình từ bảng dưới đây hoặc sử dụng [Trang Tải Tự Động Nhận Diện Hệ Điều Hành](https://vitinhhoangduc.com/download):
 
@@ -63,11 +63,12 @@ Do bộ cài `HDAIPro-Studio-win-x64.exe` phát hành miễn phí trực tiếp 
   ```bash
   curl -fsSL https://raw.githubusercontent.com/MichaelHuy/hdaipro/main/install.sh | bash
   ```
-  Trình cài đặt sẽ tự động nhận diện kiến trúc máy Mac — Apple Silicon (`arm64`) hoặc Intel (`x64`) — đối chiếu mã băm an toàn `SHA-256`, cài đặt vào `/Applications/HDAIPro Studio.app` và khởi chạy ứng dụng.
-* **Cách 2 (Nếu đã tải thủ công tệp `.dmg`):** Kéo **HDAIPro Studio** vào thư mục `Applications` (lưu ý: toàn bộ FFmpeg & Remotion đã đóng gói sẵn, bạn **không cần cài đặt Xcode Command Line Tools ~2 GB**). Nếu macOS hiện cảnh báo Gatekeeper, vào **System Settings → Privacy & Security → Open Anyway** hoặc chạy lệnh sau trong **Terminal**:
+  Trình cài đặt sẽ tự động nhận diện kiến trúc máy Mac — Apple Silicon (`arm64`) hoặc Intel (`x64`) — đối chiếu mã băm an toàn `SHA-256` (Fail-Closed), cài đặt vào `/Applications/HDAIPro Studio.app` và khởi chạy ứng dụng.
+* **Cách 2 (Nếu đã tải thủ công tệp `.dmg`):** Kéo **HDAIPro Studio** vào thư mục `Applications` (toàn bộ FFmpeg & Remotion đã đóng gói sẵn, bạn **không cần cài đặt Xcode Command Line Tools ~2 GB**). Trên macOS 14 / 15+ (Sequoia), nếu hệ thống hỏi xác nhận Gatekeeper lần đầu, vào **System Settings → Privacy & Security → Open Anyway** hoặc gỡ cờ cách ly nhanh trong **Terminal**:
   ```bash
   xattr -cr "/Applications/HDAIPro Studio.app"
   ```
+* **Vì sao macOS có 2 bộ cài riêng (`mac-arm64.dmg` & `mac-x64.dmg`)?** Thay vì gộp chung Universal Fat Binary làm phình bộ cài lên hơn `325 MB`, HDAIPro Studio đóng gói tách biệt từng kiến trúc (`0 MB` phình thừa), giúp tiết kiệm `~140 MB` băng thông tải về và `~336 MB` ổ cứng SSD sau giải nén.
 
 ### 🐧 Trên Linux Desktop (Ubuntu 22.04+ / Debian 12+ / Linux Mint 64-bit)
 
@@ -99,7 +100,17 @@ Do bộ cài `HDAIPro-Studio-win-x64.exe` phát hành miễn phí trực tiếp 
 
 ---
 
-## ✨ Điểm Nổi Bật Trong Bản Chính Thức v1.0.1 & Kích Hoạt AI 1 Chạm
+## ✨ Điểm Nổi Bật Trong Bản Chính Thức v1.0.2 & Kích Hoạt AI 1 Chạm
+
+### ✨ Điểm Mới Nổi Bật Trong Bản Cập Nhật v1.0.2
+
+- **Trạm Kết Nối Trợ Lý AI Cục Bộ 1 Chạm (`0 Credit`) & Hoàn Tác Chỉnh Sửa Tức Thì:** Hỗ trợ kết nối nhanh các công cụ trợ lý AI quen thuộc ngay trên máy tính cá nhân với 35 tác vụ điều khiển xưởng dựng video tự động nhận diện khung cảnh và dự án đang mở; tích hợp bảng đối chiếu nội dung Trước / Sau trực quan kèm nút **Hoàn Tác 1 Chạm** ngay trên giao diện Studio và cơ chế bảo vệ hạn mức điểm an toàn ngay cả khi đường truyền mạng chập chờn.
+- **Chỉnh Sửa Kéo-Thả Trực Tiếp Trên Khung Xem Trước & Bố Cục Hướng Dẫn Phần Mềm Chuyên Dụng:** Cho phép chạm, kéo và căn chỉnh vị trí khung hình trực tiếp ngay trên màn hình Live Preview mà không cần nhập tọa độ thủ công; bổ sung mẫu khung hình hướng dẫn thao tác ứng dụng sắc nét chuẩn vùng an toàn `9:16` (chế độ dọc cao và toàn màn hình) cùng bộ gợi ý 3 góc triển khai kịch bản đa chiều trong NoVoice Studio.
+- **Kho Nhạc Nền Cá Nhân Tự Chủ Bản Quyền & Cá Nhân Hóa Bộ Nhận Diện Thương Hiệu Kênh:** Nạp và quản lý kho nhạc nền riêng ngay trên máy tính cá nhân, đồng bộ mượt mà vào kho dự án mà không lo xung đột bản quyền âm thanh khi đăng tải lên mạng xã hội; lưu trữ độc lập các Bộ Nhận Diện Thương Hiệu (bảng màu, phông chữ, phong cách phụ đề) theo từng tài khoản và từng kênh nội dung.
+- **Tăng Tốc Phản Hồi Giao Diện Mượt Mà & Tự Động Phục Hồi Tệp Dự Án Trên Cả 4 Phân Hệ:** Tách riêng luồng xử lý dữ liệu nền và kiểm chứng tệp dung lượng lớn sang tiến trình độc lập giúp thao tác chuyển cảnh luôn mượt mà ở 60 khung hình/giây, tự động thu hồi bộ nhớ đệm đa phương tiện khi mở nhiều dự án liên tiếp và bổ sung cơ chế lưu dự phòng tự phục hồi chống hỏng dữ liệu khi mất điện đột ngột trên cả 4 xưởng dựng.
+- **Gia Cố Khóa Toàn Vẹn Ứng Dụng & Nâng Cấp Tự Động Ổn Định Trên 4 Hệ Điều Hành:** Tối ưu hóa trình phát nháp và xuất video ngang `16:9` trong Tạo Video Từ Audio, tự động ẩn thông tin định danh cá nhân khi xuất nhật ký hỗ trợ kỹ thuật và đồng bộ bộ cài đặt gọn nhẹ trên cả **4 nền tảng**: **macOS Apple Silicon (M1+)**, **macOS Intel (x64)**, **Windows 10 / 11 (64-bit)** và **Linux Desktop (`.deb` / `.AppImage`)**.
+
+### 🚀 5 Năng Lực Cốt Lõi Trên Mọi Phiên Bản Desktop
 
 1. **Kết Xuất Video Phần Cứng Cục Bộ (Zero Cloud Queue):** Render trực tiếp chuẩn màu `H.264 / YUV420p` bằng GPU Apple Metal (`M1+`) và NVIDIA CUDA trên cả 4 hệ điều hành mà không tốn Credit đám mây.
 2. **Phòng Thu Kép VieNeu-TTS v3 Turbo 48kHz Offline & Kho Giọng Vbee Studio:** Chạy **VieNeu 48kHz** 100% offline hoàn toàn miễn phí, hoặc khám phá **Kho Giọng Vbee Studio** với gợi ý thể loại `0ms`, nghe thử nhanh `5 giây` bản phối sử thi 4 lớp (`-14 LUFS`), quy đổi minh bạch `1 Credit = 1.100 điểm` và miễn phí `0 Credit` khi gắn Token Vbee cá nhân.
@@ -115,7 +126,7 @@ Hệ sinh thái được phân tách thành **3 tầng** để bạn chỉ cài 
 
 | Phân Tầng | Thành Phần Cài Đặt | Dung Lượng | Hệ Điều Hành | Dùng Cho Tính Năng Nào & Lưu Ý Quan Trọng |
 | :--- | :--- | :--- | :--- | :--- |
-| **Tầng 1 · Có sẵn 100%** | **FFmpeg, FFprobe, Remotion GPU 60fps, Phông chữ Việt (`Be Vietnam Pro`, `Inter`, `Montserrat`) & Edge-TTS** | `0 MB` tải thêm (nằm trong bộ cài `~152–188 MB`) | Windows, macOS & Linux | Dựng ngay **NoVoice Studio**, **Video Bán Hàng**, **Video Studio**, **Vbee Studio** và xuất MP4 ngay phút đầu tiên mà chưa cần cài Python. |
+| **Tầng 1 · Có sẵn 100%** | **FFmpeg, FFprobe, Remotion GPU 60fps, Phông chữ Việt (`Be Vietnam Pro`, `Inter`, `Montserrat`) & Edge-TTS** | `0 MB` tải thêm (nằm trong bộ cài `~176–194 MB`) | Windows, macOS & Linux | Dựng ngay **NoVoice Studio**, **Video Bán Hàng**, **Video Studio**, **Vbee Studio** và xuất MP4 ngay phút đầu tiên mà chưa cần cài Python. |
 | **Tầng 2 · Gói nền HĐH** | **Python 3.12.10 (64-bit chính chủ `python.org` / `python3-venv`)** | `~25 MB` bộ cài (`~100 MB` sau cài) | Windows, macOS & Linux | Cần khi bật giọng đọc Offline **VieNeu 48kHz** hoặc **OmniVoice** (chỉ dùng bản `3.10 – 3.13`, tránh `3.14`; trên Windows nhớ tích ô `Add python.exe to PATH`, trên Ubuntu cài `python3-venv`). |
 | **Tầng 2 · Gói nền HĐH** | **Microsoft Visual C++ Redistributable 2015–2022 (x64)** | `~14 MB` (`vc_redist.x64.exe`) | Windows 10/11 64-bit | Cần trên máy mới cài lại Windows sạch để chạy mượt thực thi C++ `whisper-cli.exe` và `onnxruntime` (ngăn triệt để lỗi thiếu `VCRUNTIME140.dll` mã `0xC0000135`). |
 | **Tầng 2 · Gói nền HĐH** | **Google Chrome** (hoặc Brave / Microsoft Edge có sẵn) | Sẵn có trên đa số máy | Windows, macOS & Linux | Mở **Chrome Đồng Hành Sạch 50/50** kết nối Google Flow (**Xưởng Phim Đa Tập**) và **Đăng nháp TikTok / Facebook Reels** qua hồ sơ trình duyệt cô lập. |
@@ -126,7 +137,7 @@ Hệ sinh thái được phân tách thành **3 tầng** để bạn chỉ cài 
 
 ### Chuẩn Bị Nhanh Theo 3 Mức Nhu Cầu Sử Dụng
 
-* **Mức 1 · Cơ bản (Dựng ngay 0 phần mềm phụ):** RAM `8 GB` • Ổ cứng trống `2 GB` → Chỉ cài duy nhất **HDAIPro Studio (`~150 MB`)**.
+* **Mức 1 · Cơ bản (Dựng ngay 0 phần mềm phụ):** RAM `8 GB` • Ổ cứng trống `2 GB` → Chỉ cài duy nhất **HDAIPro Studio (`~176–194 MB`)**.
 * **Mức 2 · Phổ thông Khuyên dùng (90% người dùng):** RAM `8 GB – 16 GB` • Ổ cứng trống `8 GB – 10 GB` → **HDAIPro Studio** + **Python 3.12.10** + **VC++ x64** (trên Windows mới) + **Google Chrome** + tải 1 chạm **VieNeu (`1.25 GB`)** & **Whisper (`181–547 MB`)**.
 * **Mức 3 · Chuyên sâu Studio 4K & Đa ngôn ngữ:** RAM `16 GB – 32 GB+` • Ổ cứng trống `20 GB – 30 GB NVMe` → Bổ sung thêm gói **OmniVoice (`~6.0 GB` cả môi trường PyTorch)** + **NVIDIA Driver CUDA**.
 
