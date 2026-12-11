@@ -18,12 +18,15 @@ Tuyệt đối không tải bộ cài từ các trang chia sẻ phần mềm kh�
 
 Mỗi phiên bản phát hành đều đi kèm tệp **`SHA256SUMS.txt`** chứa mã băm mật mã học của từng gói cài đặt. Bạn có thể tự kiểm tra trước khi mở bộ cài:
 
-### Trên macOS (Apple Silicon M1+ & Intel x64)
+### Trên macOS (Apple Silicon M1+ & Intel x64 — `.dmg` & `.zip`)
 Mở **Terminal** tại thư mục chứa tệp vừa tải về và chạy:
 ```bash
 shasum -a 256 ~/Downloads/HDAIPro-Studio-mac-arm64.dmg
 # Hoặc đối với bản Mac chip Intel:
 shasum -a 256 ~/Downloads/HDAIPro-Studio-mac-x64.dmg
+# Đối với gói nén dùng cho cập nhật tự động & trình cài 1 dòng install.sh:
+shasum -a 256 ~/Downloads/HDAIPro-Studio-mac-arm64.zip
+shasum -a 256 ~/Downloads/HDAIPro-Studio-mac-x64.zip
 ```
 
 ### Trên Windows 10 / 11 (PowerShell)
@@ -43,8 +46,9 @@ sha256sum ~/Downloads/HDAIPro-Studio-linux-x64.AppImage
 
 ---
 
-## 3. Cơ Chế Bảo Vệ Tự Động Cập Nhật
-- Mọi gói cập nhật tự động tải ngầm qua ứng dụng đều được kiểm chứng chữ ký băm **`SHA-512`** đối chiếu với manifest phát hành trước khi giải nén và cài đặt. Nếu tệp tải về bị lỗi đường truyền hoặc sai lệch dù chỉ 1 bit, ứng dụng sẽ lập tức hủy bỏ và xóa tệp tạm.
+## 3. Cơ Chế Bảo Vệ Tự Động Cập Nhật & Cài Đặt 1 Dòng (`install.sh` Fail-Closed)
+- Trình cài đặt nhanh `install.sh` trên macOS luôn tải kèm bảng mã băm chính thức `SHA256SUMS.txt` và đối chiếu **Fail-Closed** mã băm **`SHA-256`** của gói `HDAIPro-Studio-mac-arm64.zip` / `HDAIPro-Studio-mac-x64.zip` trước khi giải nén vào `/Applications/HDAIPro Studio.app` (tự động hủy ngay nếu thiếu hoặc sai lệch mã băm).
+- Mọi gói cập nhật tự động tải ngầm qua ứng dụng trên Windows (`latest.yml`), macOS (`latest-mac.yml`) và Linux (`latest-linux.yml`) đều được kiểm chứng chữ ký băm **`SHA-512`** đối chiếu với manifest phát hành trước khi cài đặt. Nếu tệp tải về bị lỗi đường truyền hoặc sai lệch dù chỉ 1 bit, ứng dụng sẽ lập tức hủy bỏ và xóa tệp tạm.
 - Gói ứng dụng được bảo vệ bằng cơ chế **Electron Fuses** (vô hiệu hóa `ELECTRON_RUN_AS_NODE`, khóa cổng gỡ lỗi CLI, mã hóa lưu trữ phiên đăng nhập bằng keychain phần cứng của hệ điều hành và chỉ nạp gói `.asar` nguyên vẹn).
 
 ---
