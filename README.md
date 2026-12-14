@@ -6,7 +6,7 @@
 
 **Phần mềm Sản xuất Video Ngắn Viral 9:16, Phòng Thu Giọng Đọc AI VieNeu 48kHz & Xưởng Phim Đa Tập trên Windows, macOS & Linux**
 
-<kbd>Phiên bản: v1.0.2</kbd> &nbsp; <kbd>Phát hành: 2026-12-11</kbd> &nbsp; <kbd>macOS Silicon (M1+) & Intel (x64)</kbd> &nbsp; <kbd>Windows 10/11 (64-bit)</kbd> &nbsp; <kbd>Linux 64-bit (.deb / .AppImage)</kbd> &nbsp; <kbd>SHA-256 Verified</kbd>
+<kbd>Phiên bản: v1.0.3</kbd> &nbsp; <kbd>Phát hành: 2026-12-14</kbd> &nbsp; <kbd>macOS Silicon (M1+) & Intel (x64)</kbd> &nbsp; <kbd>Windows 10/11 (64-bit)</kbd> &nbsp; <kbd>Linux 64-bit (.deb / .AppImage)</kbd> &nbsp; <kbd>SHA-256 Verified</kbd>
 
 [**📥 Tải Tự Động Theo Máy**](https://vitinhhoangduc.com/download) • [**💎 Bảng Giá & Gói Dịch Vụ**](https://vitinhhoangduc.com/pricing) • [**📋 Nhật Ký Phiên Bản**](./CHANGELOG.md) • [**🛡️ Xác Thực SHA-256**](./SECURITY.md)
 
@@ -14,7 +14,7 @@
 
 <img src="https://vitinhhoangduc.com/images/desktop/hdaipro-hero-video-studio.png" alt="Giao diện HDAIPro Studio — NoVoice Video Chữ Động Viral 9:16 & Live Preview" width="100%" />
 
-<sub><em>Giao diện thực tế <strong>HDAIPro Studio v1.0.2</strong> — Tích hợp động cơ giọng đọc <strong>VieNeu-TTS 48kHz Offline</strong> &amp; kết xuất phần cứng GPU Metal / CUDA.</em></sub>
+<sub><em>Giao diện thực tế <strong>HDAIPro Studio v1.0.3</strong> — Tích hợp động cơ giọng đọc <strong>VieNeu-TTS 48kHz Offline</strong> &amp; kết xuất phần cứng GPU Metal / CUDA.</em></sub>
 
 </div>
 
@@ -24,7 +24,7 @@
 
 ---
 
-## 📥 Tải Xuống Phiên Bản Chính Thức (`v1.0.2`)
+## 📥 Tải Xuống Phiên Bản Chính Thức (`v1.0.3`)
 
 Bạn có thể tải trực tiếp gói cài đặt phù hợp với máy tính của mình từ bảng dưới đây hoặc sử dụng [Trang Tải Tự Động Nhận Diện Hệ Điều Hành](https://vitinhhoangduc.com/download):
 
@@ -100,15 +100,13 @@ Do bộ cài `HDAIPro-Studio-win-x64.exe` phát hành miễn phí trực tiếp 
 
 ---
 
-## ✨ Điểm Nổi Bật Trong Bản Chính Thức v1.0.2 & Kích Hoạt AI 1 Chạm
+## ✨ Điểm Nổi Bật Trong Bản Chính Thức v1.0.3 & Kích Hoạt AI 1 Chạm
 
-### ✨ Điểm Mới Nổi Bật Trong Bản Cập Nhật v1.0.2
+### ✨ Điểm Mới Trong Phiên Bản v1.0.3
 
-- **Trạm Kết Nối Trợ Lý AI Cục Bộ 1 Chạm (`0 Credit`) & Hoàn Tác Chỉnh Sửa Tức Thì:** Hỗ trợ kết nối nhanh các công cụ trợ lý AI quen thuộc ngay trên máy tính cá nhân với 35 tác vụ điều khiển xưởng dựng video tự động nhận diện khung cảnh và dự án đang mở; tích hợp bảng đối chiếu nội dung Trước / Sau trực quan kèm nút **Hoàn Tác 1 Chạm** ngay trên giao diện Studio và cơ chế bảo vệ hạn mức điểm an toàn ngay cả khi đường truyền mạng chập chờn.
-- **Chỉnh Sửa Kéo-Thả Trực Tiếp Trên Khung Xem Trước & Bố Cục Hướng Dẫn Phần Mềm Chuyên Dụng:** Cho phép chạm, kéo và căn chỉnh vị trí khung hình trực tiếp ngay trên màn hình Live Preview mà không cần nhập tọa độ thủ công; bổ sung mẫu khung hình hướng dẫn thao tác ứng dụng sắc nét chuẩn vùng an toàn `9:16` (chế độ dọc cao và toàn màn hình) cùng bộ gợi ý 3 góc triển khai kịch bản đa chiều trong NoVoice Studio.
-- **Kho Nhạc Nền Cá Nhân Tự Chủ Bản Quyền & Cá Nhân Hóa Bộ Nhận Diện Thương Hiệu Kênh:** Nạp và quản lý kho nhạc nền riêng ngay trên máy tính cá nhân, đồng bộ mượt mà vào kho dự án mà không lo xung đột bản quyền âm thanh khi đăng tải lên mạng xã hội; lưu trữ độc lập các Bộ Nhận Diện Thương Hiệu (bảng màu, phông chữ, phong cách phụ đề) theo từng tài khoản và từng kênh nội dung.
-- **Tăng Tốc Phản Hồi Giao Diện Mượt Mà & Tự Động Phục Hồi Tệp Dự Án Trên Cả 4 Phân Hệ:** Tách riêng luồng xử lý dữ liệu nền và kiểm chứng tệp dung lượng lớn sang tiến trình độc lập giúp thao tác chuyển cảnh luôn mượt mà ở 60 khung hình/giây, tự động thu hồi bộ nhớ đệm đa phương tiện khi mở nhiều dự án liên tiếp và bổ sung cơ chế lưu dự phòng tự phục hồi chống hỏng dữ liệu khi mất điện đột ngột trên cả 4 xưởng dựng.
-- **Gia Cố Khóa Toàn Vẹn Ứng Dụng & Nâng Cấp Tự Động Ổn Định Trên 4 Hệ Điều Hành:** Tối ưu hóa trình phát nháp và xuất video ngang `16:9` trong Tạo Video Từ Audio, tự động ẩn thông tin định danh cá nhân khi xuất nhật ký hỗ trợ kỹ thuật và đồng bộ bộ cài đặt gọn nhẹ trên cả **4 nền tảng**: **macOS Apple Silicon (M1+)**, **macOS Intel (x64)**, **Windows 10 / 11 (64-bit)** và **Linux Desktop (`.deb` / `.AppImage`)**.
+- Cải thiện hiệu năng xử lý dự án Video & Audio Studio trên máy trạm cá nhân.
+- Nâng cao độ ổn định của trình kết xuất video và đồng bộ hóa giọng đọc AI.
+- Tối ưu trải nghiệm giao diện người dùng và cơ chế cập nhật tự động.
 
 ### 🚀 5 Năng Lực Cốt Lõi Trên Mọi Phiên Bản Desktop
 
