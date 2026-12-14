@@ -62,7 +62,7 @@ main() {
       exit 1
     fi
   else
-    RELEASE_TAG="v1.0.1"
+    RELEASE_TAG="v1.0.3"
   fi
 
   local DOWNLOAD_BASE="${HDAIPRO_RELEASE_DOWNLOAD_BASE:-https://github.com/${REPO}/releases/download/${RELEASE_TAG}}"
