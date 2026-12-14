@@ -6,6 +6,14 @@ Tài liệu này ghi nhận các tính năng mới, cải tiến hiệu năng v�
 
 ---
 
+## [v1.0.3] — 2026-12-13
+
+### ✨ Điểm Mới Trong Phiên Bản v1.0.3
+
+- Cải thiện hiệu năng xử lý dự án Video & Audio Studio trên máy trạm cá nhân.
+- Nâng cao độ ổn định của trình kết xuất video và đồng bộ hóa giọng đọc AI.
+- Tối ưu trải nghiệm giao diện người dùng và cơ chế cập nhật tự động.
+
 ## [v1.0.2] — 2026-12-11
 
 ### ✨ Điểm Mới Nổi Bật Trong Bản Cập Nhật v1.0.2
