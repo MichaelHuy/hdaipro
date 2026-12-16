@@ -6,7 +6,17 @@ Tài liệu này ghi nhận các tính năng mới, cải tiến hiệu năng v�
 
 ---
 
-## [v1.0.3] — 2026-12-13
+## [v1.0.4] — 2026-12-16
+
+### ✨ Điểm Mới Nổi Bật Trong Bản Cập Nhật v1.0.4
+
+- **Tăng Tốc Kết Xuất Phần Cứng VideoToolbox Trên Mac Apple Silicon & Bảo Vệ Bộ Nhớ Đa Luồng:** Tự động kích hoạt bộ mã hóa phần cứng Media Engine trên các dòng máy Mac M1 / M2 / M3 / M4 giúp xuất video `H.264` mát máy, nhanh vượt trội và kiểm soát chặt mức tiêu thụ bộ nhớ khi xử lý dự án dài, đồng thời tự động chuyển đổi mượt mà sang bộ mã hóa tương thích cao trên Windows, Linux và Mac chip Intel.
+- **Tối Ưu Giọng Đọc Đa Ngôn Ngữ Cục Bộ (`-3.2 GB` RAM) & Xưởng Audio Bản Dài 60 Phút:** Cắt giảm hơn `3.2 GB` bộ nhớ khởi động cho động cơ nhân bản giọng nói cục bộ nhờ cơ chế nạp thông minh và bộ đệm hai tầng phản hồi tức thì cho toàn bộ 38 giọng mẫu cài sẵn; nâng cấp chuẩn hóa đọc số liệu, tiền tệ tiếng Việt tự nhiên và ra mắt không gian **Bản Dài** chuyên dựng thuyết minh, sách nói, podcast đêm khuya với Bàn trộn Âm thanh 4 Lớp chuẩn phát sóng (`-14 LUFS`).
+- **Bộ 5 Kỹ Năng Đạo Diễn AI & Cơ Chế Tự Hiệu Chỉnh Thông Minh Trên Trạm Kết Nối Cục Bộ (`0 Credit`):** Mở rộng gói kỹ năng tự động đồng bộ 1 chạm cho 10 trợ lý AI trên máy tính cá nhân lên **5 cẩm nang đạo diễn chuyên sâu**; bổ sung phản hồi cảm biến tự hiệu chỉnh giúp trợ lý AI tự nhận biết tên công cụ hoặc tham số gõ nhầm và khắc phục tức thì chỉ trong một nhịp gọi mà không bị lặp lỗi.
+- **Đạo Diễn Video Hướng Dẫn Cầm Tay Chỉ Việc (`1.0x`) & Chuyển Động Máy Quay Liền Mạch:** Bổ sung chế độ dựng video hướng dẫn thao tác phần mềm theo nhịp người thật `1.0x` trên cả khung ngang `16:9` lẫn khung dọc `9:16`, hỗ trợ trượt máy quay mượt mà giữa các vùng thao tác gần nhau mà không bị giật khung hình cùng hiệu ứng tâm điểm sáng rõ nét khi nhấp chuột.
+- **Nạp Điểm Nhanh VietQR 1 Chạm Ngay Trong Xưởng Dựng & Thưởng Điểm Hội Viên Tự Động:** Cho phép quét mã nạp điểm bổ sung hạn dùng 365 ngày ngay trên hộp thoại thông báo mà không làm gián đoạn dự án đang mở, tự động cộng thêm mức điểm thưởng ưu đãi dành cho hội viên đang hoạt động trên cả **4 nền tảng chính thức**: **macOS Apple Silicon (M1+)**, **macOS Intel (x64)**, **Windows 10 / 11 (64-bit)** và **Linux Desktop (`.deb` / `.AppImage`)**.
+
+## [v1.0.3] — 2026-12-14
 
 ### ✨ Điểm Mới Trong Phiên Bản v1.0.3
 
