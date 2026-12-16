@@ -6,7 +6,7 @@
 
 **Phần mềm Sản xuất Video Ngắn Viral 9:16, Phòng Thu Giọng Đọc AI VieNeu 48kHz & Xưởng Phim Đa Tập trên Windows, macOS & Linux**
 
-<kbd>Phiên bản: v1.0.3</kbd> &nbsp; <kbd>Phát hành: 2026-12-14</kbd> &nbsp; <kbd>macOS Silicon (M1+) & Intel (x64)</kbd> &nbsp; <kbd>Windows 10/11 (64-bit)</kbd> &nbsp; <kbd>Linux 64-bit (.deb / .AppImage)</kbd> &nbsp; <kbd>SHA-256 Verified</kbd>
+<kbd>Phiên bản: v1.0.4</kbd> &nbsp; <kbd>Phát hành: 2026-12-16</kbd> &nbsp; <kbd>macOS Silicon (M1+) & Intel (x64)</kbd> &nbsp; <kbd>Windows 10/11 (64-bit)</kbd> &nbsp; <kbd>Linux 64-bit (.deb / .AppImage)</kbd> &nbsp; <kbd>SHA-256 Verified</kbd>
 
 [**📥 Tải Tự Động Theo Máy**](https://vitinhhoangduc.com/download) • [**💎 Bảng Giá & Gói Dịch Vụ**](https://vitinhhoangduc.com/pricing) • [**📋 Nhật Ký Phiên Bản**](./CHANGELOG.md) • [**🛡️ Xác Thực SHA-256**](./SECURITY.md)
 
@@ -14,7 +14,7 @@
 
 <img src="https://vitinhhoangduc.com/images/desktop/hdaipro-hero-video-studio.png" alt="Giao diện HDAIPro Studio — NoVoice Video Chữ Động Viral 9:16 & Live Preview" width="100%" />
 
-<sub><em>Giao diện thực tế <strong>HDAIPro Studio v1.0.3</strong> — Tích hợp động cơ giọng đọc <strong>VieNeu-TTS 48kHz Offline</strong> &amp; kết xuất phần cứng GPU Metal / CUDA.</em></sub>
+<sub><em>Giao diện thực tế <strong>HDAIPro Studio v1.0.4</strong> — Tích hợp động cơ giọng đọc <strong>VieNeu-TTS 48kHz Offline</strong> &amp; kết xuất phần cứng GPU Metal / CUDA.</em></sub>
 
 </div>
 
@@ -24,7 +24,7 @@
 
 ---
 
-## 📥 Tải Xuống Phiên Bản Chính Thức (`v1.0.3`)
+## 📥 Tải Xuống Phiên Bản Chính Thức (`v1.0.4`)
 
 Bạn có thể tải trực tiếp gói cài đặt phù hợp với máy tính của mình từ bảng dưới đây hoặc sử dụng [Trang Tải Tự Động Nhận Diện Hệ Điều Hành](https://vitinhhoangduc.com/download):
 
@@ -100,13 +100,15 @@ Do bộ cài `HDAIPro-Studio-win-x64.exe` phát hành miễn phí trực tiếp 
 
 ---
 
-## ✨ Điểm Nổi Bật Trong Bản Chính Thức v1.0.3 & Kích Hoạt AI 1 Chạm
+## ✨ Điểm Nổi Bật Trong Bản Chính Thức v1.0.4 & Kích Hoạt AI 1 Chạm
 
-### ✨ Điểm Mới Trong Phiên Bản v1.0.3
+### ✨ Điểm Mới Nổi Bật Trong Bản Cập Nhật v1.0.4
 
-- Cải thiện hiệu năng xử lý dự án Video & Audio Studio trên máy trạm cá nhân.
-- Nâng cao độ ổn định của trình kết xuất video và đồng bộ hóa giọng đọc AI.
-- Tối ưu trải nghiệm giao diện người dùng và cơ chế cập nhật tự động.
+- **Tăng Tốc Kết Xuất Phần Cứng VideoToolbox Trên Mac Apple Silicon & Bảo Vệ Bộ Nhớ Đa Luồng:** Tự động kích hoạt bộ mã hóa phần cứng Media Engine trên các dòng máy Mac M1 / M2 / M3 / M4 giúp xuất video `H.264` mát máy, nhanh vượt trội và kiểm soát chặt mức tiêu thụ bộ nhớ khi xử lý dự án dài, đồng thời tự động chuyển đổi mượt mà sang bộ mã hóa tương thích cao trên Windows, Linux và Mac chip Intel.
+- **Tối Ưu Giọng Đọc Đa Ngôn Ngữ Cục Bộ (`-3.2 GB` RAM) & Xưởng Audio Bản Dài 60 Phút:** Cắt giảm hơn `3.2 GB` bộ nhớ khởi động cho động cơ nhân bản giọng nói cục bộ nhờ cơ chế nạp thông minh và bộ đệm hai tầng phản hồi tức thì cho toàn bộ 38 giọng mẫu cài sẵn; nâng cấp chuẩn hóa đọc số liệu, tiền tệ tiếng Việt tự nhiên và ra mắt không gian **Bản Dài** chuyên dựng thuyết minh, sách nói, podcast đêm khuya với Bàn trộn Âm thanh 4 Lớp chuẩn phát sóng (`-14 LUFS`).
+- **Bộ 5 Kỹ Năng Đạo Diễn AI & Cơ Chế Tự Hiệu Chỉnh Thông Minh Trên Trạm Kết Nối Cục Bộ (`0 Credit`):** Mở rộng gói kỹ năng tự động đồng bộ 1 chạm cho 10 trợ lý AI trên máy tính cá nhân lên **5 cẩm nang đạo diễn chuyên sâu**; bổ sung phản hồi cảm biến tự hiệu chỉnh giúp trợ lý AI tự nhận biết tên công cụ hoặc tham số gõ nhầm và khắc phục tức thì chỉ trong một nhịp gọi mà không bị lặp lỗi.
+- **Đạo Diễn Video Hướng Dẫn Cầm Tay Chỉ Việc (`1.0x`) & Chuyển Động Máy Quay Liền Mạch:** Bổ sung chế độ dựng video hướng dẫn thao tác phần mềm theo nhịp người thật `1.0x` trên cả khung ngang `16:9` lẫn khung dọc `9:16`, hỗ trợ trượt máy quay mượt mà giữa các vùng thao tác gần nhau mà không bị giật khung hình cùng hiệu ứng tâm điểm sáng rõ nét khi nhấp chuột.
+- **Nạp Điểm Nhanh VietQR 1 Chạm Ngay Trong Xưởng Dựng & Thưởng Điểm Hội Viên Tự Động:** Cho phép quét mã nạp điểm bổ sung hạn dùng 365 ngày ngay trên hộp thoại thông báo mà không làm gián đoạn dự án đang mở, tự động cộng thêm mức điểm thưởng ưu đãi dành cho hội viên đang hoạt động trên cả **4 nền tảng chính thức**: **macOS Apple Silicon (M1+)**, **macOS Intel (x64)**, **Windows 10 / 11 (64-bit)** và **Linux Desktop (`.deb` / `.AppImage`)**.
 
 ### 🚀 5 Năng Lực Cốt Lõi Trên Mọi Phiên Bản Desktop
 
