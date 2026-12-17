@@ -6,9 +6,10 @@
 
 ## 1. Nguồn Tải Chính Thức Duy Nhất
 
-Khách hàng chỉ nên tải bộ cài đặt **HDAIPro Studio** từ 2 địa chỉ chính thức sau:
+Khách hàng chỉ nên tải bộ cài đặt **HDAIPro Studio** từ 3 địa chỉ phân phối chính thức sau:
 1. Trang tải trên Website chủ quản: **`https://vitinhhoangduc.com/download`**
-2. Cổng phát hành chính thức trên GitHub: **`https://github.com/MichaelHuy/hdaipro/releases`**
+2. Mạng phân phối tốc độ cao Cloudflare R2 Edge CDN: **`https://releases.vitinhhoangduc.com`**
+3. Cổng phát hành dự phòng chính thức trên GitHub: **`https://github.com/MichaelHuy/hdaipro/releases`**
 
 Tuyệt đối không tải bộ cài từ các trang chia sẻ phần mềm không rõ nguồn gốc để tránh nguy cơ bị gắn kèm phần mềm độc hại.
 
@@ -42,7 +43,7 @@ sha256sum ~/Downloads/HDAIPro-Studio-linux-x64.deb
 sha256sum ~/Downloads/HDAIPro-Studio-linux-x64.AppImage
 ```
 
-Đối chiếu chuỗi 64 ký tự hiện ra với dòng tương ứng trong tệp [`SHA256SUMS.txt`](https://github.com/MichaelHuy/hdaipro/releases/latest/download/SHA256SUMS.txt). Nếu trùng khớp 100%, tệp cài đặt của bạn hoàn toàn nguyên bản từ hệ thống đóng gói tự động của Vi Tính Hoàng Đức.
+Đối chiếu chuỗi 64 ký tự hiện ra với dòng tương ứng trong tệp [**Link 1 · `SHA256SUMS.txt` (CDN Tốc Độ Cao)**](https://releases.vitinhhoangduc.com/desktop/channels/stable/SHA256SUMS.txt) hoặc [Link 2 · `SHA256SUMS.txt` (GitHub Mirror)](https://github.com/MichaelHuy/hdaipro/releases/latest/download/SHA256SUMS.txt). Nếu trùng khớp 100%, tệp cài đặt của bạn hoàn toàn nguyên bản từ hệ thống đóng gói tự động của Vi Tính Hoàng Đức.
 
 ---
 
