@@ -6,7 +6,7 @@
 
 **Phần mềm Sản xuất Video Ngắn Viral 9:16, Phòng Thu Giọng Đọc AI VieNeu 48kHz & Xưởng Phim Đa Tập trên Windows, macOS & Linux**
 
-<kbd>Phiên bản: v1.0.4</kbd> &nbsp; <kbd>Phát hành: 2026-12-16</kbd> &nbsp; <kbd>macOS Silicon (M1+) & Intel (x64)</kbd> &nbsp; <kbd>Windows 10/11 (64-bit)</kbd> &nbsp; <kbd>Linux 64-bit (.deb / .AppImage)</kbd> &nbsp; <kbd>SHA-256 Verified</kbd>
+<kbd>Phiên bản: v1.0.4</kbd> &nbsp; <kbd>Phát hành: 2026-12-17</kbd> &nbsp; <kbd>macOS Silicon (M1+) & Intel (x64)</kbd> &nbsp; <kbd>Windows 10/11 (64-bit)</kbd> &nbsp; <kbd>Linux 64-bit (.deb / .AppImage)</kbd> &nbsp; <kbd>SHA-256 Verified</kbd>
 
 [**📥 Tải Tự Động Theo Máy**](https://vitinhhoangduc.com/download) • [**💎 Bảng Giá & Gói Dịch Vụ**](https://vitinhhoangduc.com/pricing) • [**📋 Nhật Ký Phiên Bản**](./CHANGELOG.md) • [**🛡️ Xác Thực SHA-256**](./SECURITY.md)
 
@@ -26,16 +26,17 @@
 
 ## 📥 Tải Xuống Phiên Bản Chính Thức (`v1.0.4`)
 
-Bạn có thể tải trực tiếp gói cài đặt phù hợp với máy tính của mình từ bảng dưới đây hoặc sử dụng [Trang Tải Tự Động Nhận Diện Hệ Điều Hành](https://vitinhhoangduc.com/download):
+Bạn có thể tải trực tiếp gói cài đặt phù hợp với máy tính của mình từ bảng dưới đây (**Link 1 · CDN Tốc Độ Cao** khuyên dùng để tải trong vài giây, kèm **Link 2 · Link Thay Thế GitHub Mirror** dự phòng khi mạng nội bộ chặn CDN) hoặc mở [Trang Tải Tự Động Nhận Diện Hệ Điều Hành](https://vitinhhoangduc.com/download):
 
-| Hệ Điều Hành / Kiến Trúc | Gói Cài Đặt Trực Tiếp | Ghi Chú Khuyên Dùng |
-| :--- | :--- | :--- |
-| 🪟 **Windows 10 / 11 (64-bit Installer)** | [**Tải HDAIPro-Studio-win-x64.exe**](https://github.com/MichaelHuy/hdaipro/releases/latest/download/HDAIPro-Studio-win-x64.exe) | Trình cài đặt chuẩn NSIS hỗ trợ cập nhật tự động |
-| 🍏 **macOS (Apple Silicon · từ M1 trở lên)** | [**Tải HDAIPro-Studio-mac-arm64.dmg**](https://github.com/MichaelHuy/hdaipro/releases/latest/download/HDAIPro-Studio-mac-arm64.dmg) | Tối ưu phần cứng GPU Metal tốc độ cao |
-| 💻 **macOS (Chip Intel Core i5 / i7 / i9)** | [**Tải HDAIPro-Studio-mac-x64.dmg**](https://github.com/MichaelHuy/hdaipro/releases/latest/download/HDAIPro-Studio-mac-x64.dmg) | Dành cho MacBook / iMac chip Intel 64-bit (macOS 13+) |
-| 🐧 **Linux Desktop (Ubuntu / Debian / Mint 64-bit)** | [**Tải .deb**](https://github.com/MichaelHuy/hdaipro/releases/latest/download/HDAIPro-Studio-linux-x64.deb) • [**Tải .AppImage**](https://github.com/MichaelHuy/hdaipro/releases/latest/download/HDAIPro-Studio-linux-x64.AppImage) | Gói `.deb` cài đặt chuẩn APT hoặc `.AppImage` chạy ngay |
+| Hệ Điều Hành / Kiến Trúc | Link 1 · CDN Tốc Độ Cao (Khuyên dùng) | Link 2 · Link Thay Thế (GitHub Mirror) | Ghi Chú |
+| :--- | :--- | :--- | :--- |
+| 🪟 **Windows 10 / 11 (64-bit Installer)** | [**⚡ Tải nhanh CDN (.exe)**](https://releases.vitinhhoangduc.com/desktop/releases/v1.0.4/HDAIPro-Studio-win-x64.exe) | [Link thay thế GitHub (.exe)](https://github.com/MichaelHuy/hdaipro/releases/download/v1.0.4/HDAIPro-Studio-win-x64.exe) | Trình cài đặt chuẩn NSIS hỗ trợ cập nhật tự động |
+| 🍏 **macOS (Apple Silicon · từ M1 trở lên)** | [**⚡ Tải nhanh CDN (.dmg)**](https://releases.vitinhhoangduc.com/desktop/releases/v1.0.4/HDAIPro-Studio-mac-arm64.dmg) | [Link thay thế GitHub (.dmg)](https://github.com/MichaelHuy/hdaipro/releases/download/v1.0.4/HDAIPro-Studio-mac-arm64.dmg) | Tối ưu phần cứng GPU Metal tốc độ cao |
+| 💻 **macOS (Chip Intel Core i5 / i7 / i9)** | [**⚡ Tải nhanh CDN (.dmg)**](https://releases.vitinhhoangduc.com/desktop/releases/v1.0.4/HDAIPro-Studio-mac-x64.dmg) | [Link thay thế GitHub (.dmg)](https://github.com/MichaelHuy/hdaipro/releases/download/v1.0.4/HDAIPro-Studio-mac-x64.dmg) | Dành cho MacBook / iMac chip Intel 64-bit (macOS 13+) |
+| 🐧 **Linux Ubuntu / Debian / Mint (64-bit)** | [**⚡ Tải nhanh CDN (.deb)**](https://releases.vitinhhoangduc.com/desktop/releases/v1.0.4/HDAIPro-Studio-linux-x64.deb) | [Link thay thế GitHub (.deb)](https://github.com/MichaelHuy/hdaipro/releases/download/v1.0.4/HDAIPro-Studio-linux-x64.deb) | Gói `.deb` cài đặt chuẩn APT khuyên dùng |
+| 🐧 **Linux Portable (64-bit AppImage)** | [**⚡ Tải nhanh CDN (.AppImage)**](https://releases.vitinhhoangduc.com/desktop/releases/v1.0.4/HDAIPro-Studio-linux-x64.AppImage) | [Link thay thế GitHub (.AppImage)](https://github.com/MichaelHuy/hdaipro/releases/download/v1.0.4/HDAIPro-Studio-linux-x64.AppImage) | Gói `.AppImage` độc lập chạy ngay |
 
-🔗 **Xem toàn bộ lịch sử phiên bản & mã băm xác thực:** [Danh sách Releases](https://github.com/MichaelHuy/hdaipro/releases) • [CHANGELOG.md](./CHANGELOG.md) • [SHA256SUMS.txt](https://github.com/MichaelHuy/hdaipro/releases/latest/download/SHA256SUMS.txt)
+🔗 **Lịch sử phiên bản & Bảng mã băm xác thực (`SHA256SUMS.txt`):** [**Link 1 · SHA256SUMS.txt (CDN)**](https://releases.vitinhhoangduc.com/desktop/releases/v1.0.4/SHA256SUMS.txt) • [Link 2 · SHA256SUMS.txt (GitHub Mirror)](https://github.com/MichaelHuy/hdaipro/releases/download/v1.0.4/SHA256SUMS.txt) • [Danh sách Releases](https://github.com/MichaelHuy/hdaipro/releases) • [CHANGELOG.md](./CHANGELOG.md)
 
 ---
 
@@ -43,7 +44,7 @@ Bạn có thể tải trực tiếp gói cài đặt phù hợp với máy tính
 
 ### 🪟 Trên Windows 10 / 11 — 3 thao tác mở bộ cài lần đầu trong 10 giây
 
-Do bộ cài `HDAIPro-Studio-win-x64.exe` phát hành miễn phí trực tiếp từ GitHub Releases chính thức (cài gọn trong thư mục người dùng không đòi quyền Quản trị viên Admin và công khai mã toàn vẹn `SHA-256`), ở lần tải và mở đầu tiên bạn thực hiện theo **3 bước ngắn** (**1 lần duy nhất** lúc cài đặt):
+Do bộ cài `HDAIPro-Studio-win-x64.exe` được phân phối qua CDN Edge và GitHub mirror chính thức (cài gọn trong thư mục người dùng không đòi quyền Quản trị viên Admin và công khai mã toàn vẹn `SHA-256`), ở lần tải và mở đầu tiên bạn thực hiện theo **3 bước ngắn** (**1 lần duy nhất** lúc cài đặt):
 
 1. **Trên thanh tải xuống Microsoft Edge / Chrome (nếu hỏi xác nhận):** Bấm biểu tượng dấu 3 chấm `⋯` cạnh tên tệp `HDAIPro-Studio-win-x64.exe` ở góc phải trình duyệt → chọn **Giữ (`Keep`)** → **Hiển thị thêm (`Show more`)** → **Vẫn giữ (`Keep anyway`)**.
 2. **Mở khóa hộp thoại xanh Windows SmartScreen (nếu xuất hiện `"Windows protected your PC"` / *"Windows đã bảo vệ PC của bạn"*):**
@@ -59,11 +60,15 @@ Do bộ cài `HDAIPro-Studio-win-x64.exe` phát hành miễn phí trực tiếp 
 
 ### 🍏 Trên macOS 13 / 14 / 15+ — Cài nhanh 1 dòng lệnh hoặc kéo `.dmg`
 
-* **Cách 1 (Khuyên dùng — Cài đặt & tự động gỡ Gatekeeper bằng 1 dòng lệnh):** Mở ứng dụng **Terminal** và dán lệnh sau:
+* **Cách 1 (Khuyên dùng — Cài đặt & tự động gỡ Gatekeeper bằng 1 dòng lệnh):** Mở ứng dụng **Terminal** và dán lệnh tốc độ cao qua Edge CDN:
+  ```bash
+  curl -fsSL https://releases.vitinhhoangduc.com/install.sh | bash
+  ```
+  *Link lệnh thay thế qua GitHub Mirror (nếu mạng doanh nghiệp chặn tên miền CDN):*
   ```bash
   curl -fsSL https://raw.githubusercontent.com/MichaelHuy/hdaipro/main/install.sh | bash
   ```
-  Trình cài đặt sẽ tự động nhận diện kiến trúc máy Mac — Apple Silicon (`arm64`) hoặc Intel (`x64`) — đối chiếu mã băm an toàn `SHA-256` (Fail-Closed), cài đặt vào `/Applications/HDAIPro Studio.app` và khởi chạy ứng dụng.
+  Trình cài đặt sẽ tự động nhận diện kiến trúc máy Mac — Apple Silicon (`arm64`) hoặc Intel (`x64`) — tải đa luồng 8 kênh song song, đối chiếu mã băm an toàn `SHA-256` (Fail-Closed), cài đặt vào `/Applications/HDAIPro Studio.app` và khởi chạy ứng dụng.
 * **Cách 2 (Nếu đã tải thủ công tệp `.dmg`):** Kéo **HDAIPro Studio** vào thư mục `Applications` (toàn bộ FFmpeg & Remotion đã đóng gói sẵn, bạn **không cần cài đặt Xcode Command Line Tools ~2 GB**). Trên macOS 14 / 15+ (Sequoia), nếu hệ thống hỏi xác nhận Gatekeeper lần đầu, vào **System Settings → Privacy & Security → Open Anyway** hoặc gỡ cờ cách ly nhanh trong **Terminal**:
   ```bash
   xattr -cr "/Applications/HDAIPro Studio.app"
