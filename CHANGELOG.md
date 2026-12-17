@@ -2,7 +2,7 @@
 
 Tài liệu này ghi nhận các tính năng mới, cải tiến hiệu năng và bản vá lỗi chính thức dành cho khách hàng sử dụng **HDAIPro Studio Desktop**.
 
-> Tải phiên bản mới nhất tại: [vitinhhoangduc.com/download](https://vitinhhoangduc.com/download) hoặc mục [GitHub Releases](https://github.com/MichaelHuy/hdaipro/releases/latest).
+> Tải phiên bản mới nhất qua CDN tốc độ cao tại [vitinhhoangduc.com/download](https://vitinhhoangduc.com/download) hoặc kho lưu trữ dự phòng [GitHub Releases](https://github.com/MichaelHuy/hdaipro/releases/latest).
 
 ---
 
