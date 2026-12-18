@@ -6,7 +6,7 @@
 
 **Phần mềm Sản xuất Video Ngắn Viral 9:16, Phòng Thu Giọng Đọc AI VieNeu 48kHz & Xưởng Phim Đa Tập trên Windows, macOS & Linux**
 
-<kbd>Phiên bản: v1.0.4</kbd> &nbsp; <kbd>Phát hành: 2026-12-17</kbd> &nbsp; <kbd>macOS Silicon (M1+) & Intel (x64)</kbd> &nbsp; <kbd>Windows 10/11 (64-bit)</kbd> &nbsp; <kbd>Linux 64-bit (.deb / .AppImage)</kbd> &nbsp; <kbd>SHA-256 Verified</kbd>
+<kbd>Phiên bản: v1.0.5</kbd> &nbsp; <kbd>Phát hành: 2026-12-18</kbd> &nbsp; <kbd>macOS Silicon (M1+) & Intel (x64)</kbd> &nbsp; <kbd>Windows 10/11 (64-bit)</kbd> &nbsp; <kbd>Linux 64-bit (.deb / .AppImage)</kbd> &nbsp; <kbd>SHA-256 Verified</kbd>
 
 [**📥 Tải Tự Động Theo Máy**](https://vitinhhoangduc.com/download) • [**💎 Bảng Giá & Gói Dịch Vụ**](https://vitinhhoangduc.com/pricing) • [**📋 Nhật Ký Phiên Bản**](./CHANGELOG.md) • [**🛡️ Xác Thực SHA-256**](./SECURITY.md)
 
@@ -14,7 +14,7 @@
 
 <img src="https://vitinhhoangduc.com/images/desktop/hdaipro-hero-video-studio.png" alt="Giao diện HDAIPro Studio — NoVoice Video Chữ Động Viral 9:16 & Live Preview" width="100%" />
 
-<sub><em>Giao diện thực tế <strong>HDAIPro Studio v1.0.4</strong> — Tích hợp động cơ giọng đọc <strong>VieNeu-TTS 48kHz Offline</strong> &amp; kết xuất phần cứng GPU Metal / CUDA.</em></sub>
+<sub><em>Giao diện thực tế <strong>HDAIPro Studio v1.0.5</strong> — Tích hợp động cơ giọng đọc <strong>VieNeu-TTS 48kHz Offline</strong> &amp; kết xuất phần cứng GPU Metal / CUDA.</em></sub>
 
 </div>
 
@@ -24,19 +24,19 @@
 
 ---
 
-## 📥 Tải Xuống Phiên Bản Chính Thức (`v1.0.4`)
+## 📥 Tải Xuống Phiên Bản Chính Thức (`v1.0.5`)
 
 Bạn có thể tải trực tiếp gói cài đặt phù hợp với máy tính của mình từ bảng dưới đây (**Link 1 · CDN Tốc Độ Cao** khuyên dùng để tải trong vài giây, kèm **Link 2 · Link Thay Thế GitHub Mirror** dự phòng khi mạng nội bộ chặn CDN) hoặc mở [Trang Tải Tự Động Nhận Diện Hệ Điều Hành](https://vitinhhoangduc.com/download):
 
 | Hệ Điều Hành / Kiến Trúc | Link 1 · CDN Tốc Độ Cao (Khuyên dùng) | Link 2 · Link Thay Thế (GitHub Mirror) | Ghi Chú |
 | :--- | :--- | :--- | :--- |
-| 🪟 **Windows 10 / 11 (64-bit Installer)** | [**⚡ Tải nhanh CDN (.exe)**](https://releases.vitinhhoangduc.com/desktop/releases/v1.0.4/HDAIPro-Studio-win-x64.exe) | [Link thay thế GitHub (.exe)](https://github.com/MichaelHuy/hdaipro/releases/download/v1.0.4/HDAIPro-Studio-win-x64.exe) | Trình cài đặt chuẩn NSIS hỗ trợ cập nhật tự động |
-| 🍏 **macOS (Apple Silicon · từ M1 trở lên)** | [**⚡ Tải nhanh CDN (.dmg)**](https://releases.vitinhhoangduc.com/desktop/releases/v1.0.4/HDAIPro-Studio-mac-arm64.dmg) | [Link thay thế GitHub (.dmg)](https://github.com/MichaelHuy/hdaipro/releases/download/v1.0.4/HDAIPro-Studio-mac-arm64.dmg) | Tối ưu phần cứng GPU Metal tốc độ cao |
-| 💻 **macOS (Chip Intel Core i5 / i7 / i9)** | [**⚡ Tải nhanh CDN (.dmg)**](https://releases.vitinhhoangduc.com/desktop/releases/v1.0.4/HDAIPro-Studio-mac-x64.dmg) | [Link thay thế GitHub (.dmg)](https://github.com/MichaelHuy/hdaipro/releases/download/v1.0.4/HDAIPro-Studio-mac-x64.dmg) | Dành cho MacBook / iMac chip Intel 64-bit (macOS 13+) |
-| 🐧 **Linux Ubuntu / Debian / Mint (64-bit)** | [**⚡ Tải nhanh CDN (.deb)**](https://releases.vitinhhoangduc.com/desktop/releases/v1.0.4/HDAIPro-Studio-linux-x64.deb) | [Link thay thế GitHub (.deb)](https://github.com/MichaelHuy/hdaipro/releases/download/v1.0.4/HDAIPro-Studio-linux-x64.deb) | Gói `.deb` cài đặt chuẩn APT khuyên dùng |
-| 🐧 **Linux Portable (64-bit AppImage)** | [**⚡ Tải nhanh CDN (.AppImage)**](https://releases.vitinhhoangduc.com/desktop/releases/v1.0.4/HDAIPro-Studio-linux-x64.AppImage) | [Link thay thế GitHub (.AppImage)](https://github.com/MichaelHuy/hdaipro/releases/download/v1.0.4/HDAIPro-Studio-linux-x64.AppImage) | Gói `.AppImage` độc lập chạy ngay |
+| 🪟 **Windows 10 / 11 (64-bit Installer)** | [**⚡ Tải nhanh CDN (.exe)**](https://releases.vitinhhoangduc.com/desktop/releases/v1.0.5/HDAIPro-Studio-win-x64.exe) | [Link thay thế GitHub (.exe)](https://github.com/MichaelHuy/hdaipro/releases/download/v1.0.5/HDAIPro-Studio-win-x64.exe) | Trình cài đặt chuẩn NSIS hỗ trợ cập nhật tự động |
+| 🍏 **macOS (Apple Silicon · từ M1 trở lên)** | [**⚡ Tải nhanh CDN (.dmg)**](https://releases.vitinhhoangduc.com/desktop/releases/v1.0.5/HDAIPro-Studio-mac-arm64.dmg) | [Link thay thế GitHub (.dmg)](https://github.com/MichaelHuy/hdaipro/releases/download/v1.0.5/HDAIPro-Studio-mac-arm64.dmg) | Tối ưu phần cứng GPU Metal tốc độ cao |
+| 💻 **macOS (Chip Intel Core i5 / i7 / i9)** | [**⚡ Tải nhanh CDN (.dmg)**](https://releases.vitinhhoangduc.com/desktop/releases/v1.0.5/HDAIPro-Studio-mac-x64.dmg) | [Link thay thế GitHub (.dmg)](https://github.com/MichaelHuy/hdaipro/releases/download/v1.0.5/HDAIPro-Studio-mac-x64.dmg) | Dành cho MacBook / iMac chip Intel 64-bit (macOS 13+) |
+| 🐧 **Linux Ubuntu / Debian / Mint (64-bit)** | [**⚡ Tải nhanh CDN (.deb)**](https://releases.vitinhhoangduc.com/desktop/releases/v1.0.5/HDAIPro-Studio-linux-x64.deb) | [Link thay thế GitHub (.deb)](https://github.com/MichaelHuy/hdaipro/releases/download/v1.0.5/HDAIPro-Studio-linux-x64.deb) | Gói `.deb` cài đặt chuẩn APT khuyên dùng |
+| 🐧 **Linux Portable (64-bit AppImage)** | [**⚡ Tải nhanh CDN (.AppImage)**](https://releases.vitinhhoangduc.com/desktop/releases/v1.0.5/HDAIPro-Studio-linux-x64.AppImage) | [Link thay thế GitHub (.AppImage)](https://github.com/MichaelHuy/hdaipro/releases/download/v1.0.5/HDAIPro-Studio-linux-x64.AppImage) | Gói `.AppImage` độc lập chạy ngay |
 
-🔗 **Lịch sử phiên bản & Bảng mã băm xác thực (`SHA256SUMS.txt`):** [**Link 1 · SHA256SUMS.txt (CDN)**](https://releases.vitinhhoangduc.com/desktop/releases/v1.0.4/SHA256SUMS.txt) • [Link 2 · SHA256SUMS.txt (GitHub Mirror)](https://github.com/MichaelHuy/hdaipro/releases/download/v1.0.4/SHA256SUMS.txt) • [Danh sách Releases](https://github.com/MichaelHuy/hdaipro/releases) • [CHANGELOG.md](./CHANGELOG.md)
+🔗 **Lịch sử phiên bản & Bảng mã băm xác thực (`SHA256SUMS.txt`):** [**Link 1 · SHA256SUMS.txt (CDN)**](https://releases.vitinhhoangduc.com/desktop/releases/v1.0.5/SHA256SUMS.txt) • [Link 2 · SHA256SUMS.txt (GitHub Mirror)](https://github.com/MichaelHuy/hdaipro/releases/download/v1.0.5/SHA256SUMS.txt) • [Danh sách Releases](https://github.com/MichaelHuy/hdaipro/releases) • [CHANGELOG.md](./CHANGELOG.md)
 
 ---
 
@@ -105,15 +105,26 @@ Do bộ cài `HDAIPro-Studio-win-x64.exe` được phân phối qua CDN Edge và
 
 ---
 
-## ✨ Điểm Nổi Bật Trong Bản Chính Thức v1.0.4 & Kích Hoạt AI 1 Chạm
+## ✨ Điểm Nổi Bật Trong Bản Chính Thức v1.0.5 & Kích Hoạt AI 1 Chạm
 
-### ✨ Điểm Mới Nổi Bật Trong Bản Cập Nhật v1.0.4
+### ✨ Điểm Mới (Mới)
 
-- **Tăng Tốc Kết Xuất Phần Cứng VideoToolbox Trên Mac Apple Silicon & Bảo Vệ Bộ Nhớ Đa Luồng:** Tự động kích hoạt bộ mã hóa phần cứng Media Engine trên các dòng máy Mac M1 / M2 / M3 / M4 giúp xuất video `H.264` mát máy, nhanh vượt trội và kiểm soát chặt mức tiêu thụ bộ nhớ khi xử lý dự án dài, đồng thời tự động chuyển đổi mượt mà sang bộ mã hóa tương thích cao trên Windows, Linux và Mac chip Intel.
-- **Tối Ưu Giọng Đọc Đa Ngôn Ngữ Cục Bộ (`-3.2 GB` RAM) & Xưởng Audio Bản Dài 60 Phút:** Cắt giảm hơn `3.2 GB` bộ nhớ khởi động cho động cơ nhân bản giọng nói cục bộ nhờ cơ chế nạp thông minh và bộ đệm hai tầng phản hồi tức thì cho toàn bộ 38 giọng mẫu cài sẵn; nâng cấp chuẩn hóa đọc số liệu, tiền tệ tiếng Việt tự nhiên và ra mắt không gian **Bản Dài** chuyên dựng thuyết minh, sách nói, podcast đêm khuya với Bàn trộn Âm thanh 4 Lớp chuẩn phát sóng (`-14 LUFS`).
-- **Bộ 5 Kỹ Năng Đạo Diễn AI & Cơ Chế Tự Hiệu Chỉnh Thông Minh Trên Trạm Kết Nối Cục Bộ (`0 Credit`):** Mở rộng gói kỹ năng tự động đồng bộ 1 chạm cho 10 trợ lý AI trên máy tính cá nhân lên **5 cẩm nang đạo diễn chuyên sâu**; bổ sung phản hồi cảm biến tự hiệu chỉnh giúp trợ lý AI tự nhận biết tên công cụ hoặc tham số gõ nhầm và khắc phục tức thì chỉ trong một nhịp gọi mà không bị lặp lỗi.
-- **Đạo Diễn Video Hướng Dẫn Cầm Tay Chỉ Việc (`1.0x`) & Chuyển Động Máy Quay Liền Mạch:** Bổ sung chế độ dựng video hướng dẫn thao tác phần mềm theo nhịp người thật `1.0x` trên cả khung ngang `16:9` lẫn khung dọc `9:16`, hỗ trợ trượt máy quay mượt mà giữa các vùng thao tác gần nhau mà không bị giật khung hình cùng hiệu ứng tâm điểm sáng rõ nét khi nhấp chuột.
-- **Nạp Điểm Nhanh VietQR 1 Chạm Ngay Trong Xưởng Dựng & Thưởng Điểm Hội Viên Tự Động:** Cho phép quét mã nạp điểm bổ sung hạn dùng 365 ngày ngay trên hộp thoại thông báo mà không làm gián đoạn dự án đang mở, tự động cộng thêm mức điểm thưởng ưu đãi dành cho hội viên đang hoạt động trên cả **4 nền tảng chính thức**: **macOS Apple Silicon (M1+)**, **macOS Intel (x64)**, **Windows 10 / 11 (64-bit)** và **Linux Desktop (`.deb` / `.AppImage`)**.
+- **Tải Nhanh Kênh Đôi CDN & Tải Song Song Đa Luồng (Auto-Update + Cài Đặt):** Kích hoạt kênh phân phối tốc độ cao Cloudflare R2 Edge CDN làm nguồn ưu tiên kèm dự phòng GitHub Mirror cho hệ thống tự động cập nhật và trình cài đặt nhanh trên macOS; bổ sung cơ chế tải song song **4 luồng HTTP Range** trong bộ tự động cập nhật macOS và **8 luồng HTTP Range** trong trình cài đặt nhanh (kèm tự nối lại đúng vị trí nếu rớt mạng) để rút ngắn đáng kể thời gian tải bộ cài đặt.
+- **Cổng Tải Xuống Kênh Đôi & Khởi Tạo Dự Án Trực Tiếp Qua Liên Kết Trợ Lý AI (`0 Credit`):** Bảng tải xuống và hộp thoại đối chiếu mã băm `SHA-256` đồng bộ song song 2 đường dẫn tải (CDN tốc độ cao + GitHub Mirror) cho cả **4 nền tảng** (**macOS Apple Silicon**, **macOS Intel**, **Windows 10/11**, **Linux `.deb` / `.AppImage`**); nút liên kết Trợ Lý AI ngay từ màn hình Tạo mới tạo liên kết `hdaipro://` chế độ khởi tạo giúp trợ lý AI cục bộ nhận diện chính xác phân hệ đang mở và hướng dẫn dựng video từ chủ đề, kịch bản hoặc đường link.
+- **Tự Động Lưu Bản Nháp & Chế Độ Trợ Lý AI Phân Tích Trước Khi Sửa (`0 Credit`):** Khi sao chép liên kết chia sẻ `hdaipro://` từ các xưởng dựng video, ứng dụng tự động lưu đầy đủ các bước đang chỉnh sửa chưa lưu để trợ lý AI đọc đúng trạng thái mới nhất; đồng thời bổ sung quy trình **Phân Tích & Tư Vấn Trước Khi Sửa** (đọc kiểm định 3 cổng và đề xuất 3–5 phương án nâng cấp để bạn chọn trước khi áp dụng) cùng thông báo hướng dẫn kết nối nhanh 1 chạm khi chưa ghép nối trợ lý AI.
+- **Nhận Kịch Bản Video Bán Hàng Từ Web Qua Liên Kết Sâu & Bảng Nhớ Tạm (`0 Credit`):** Hỗ trợ mở thẳng kịch bản sản phẩm từ trang xu hướng trên web về xưởng Video Bán Hàng qua liên kết `hdaipro://` hoặc tự động nhận diện an toàn đúng định dạng mã kịch bản `TP-XXXXXX` trong bảng nhớ tạm (chỉ lọc đúng mã kịch bản, không chuyển tiếp nội dung khác) để khôi phục nhanh vào bảng phân cảnh với `0 Credit`.
+
+### 🛠️ Đã Sửa
+
+- **Nạp ổn định danh mục giọng đọc Vbee trong ứng dụng Desktop (`file://`):** Chuẩn hóa đường dẫn gọi danh mục giọng đọc và hàng đợi tải song song khi chạy ứng dụng đóng gói cục bộ, đảm bảo danh sách giọng đọc và hệ số điểm hiển thị chính xác.
+- **Chống nhiễu báo cáo khi tiến trình GPU Chromium tự phục hồi:** Phân loại đúng mã thoát khôi phục ngữ cảnh đồ họa (`exitCode 34`) và kiểm soát ngưỡng lặp sự cố để giữ cảnh xem trước Video Studio ổn định, không gửi cảnh báo sai khi kết xuất lâu.
+- **Chuẩn hóa nhận diện chế độ vận hành trong gói ứng dụng:** Đảm bảo gói ứng dụng phát hành luôn chạy ở chế độ sản xuất (`production`) và định vị chính xác tài nguyên đóng gói kèm bộ lọc bảo vệ lỗi đầu cuối.
+- **Khóa chặt kiểm tra mã băm `SHA256SUMS.txt` theo chế độ Fail-Closed:** Ngăn chặn rơi ngược sang nguồn từ xa khi kiểm chứng gói cài đặt từ nguồn tùy chỉnh hoặc cục bộ không có bảng mã băm hợp lệ.
+
+### 🔄 Thay Đổi
+
+- **Rút gọn thời gian dò tốc độ kênh tải:** Ưu tiên chuyển thẳng sang CDN chính khi tốc độ đạt ngưỡng ổn định và lưu đệm ngắn hạn trạng thái kết nối để màn hình tải xuống phản hồi tức thì.
+- **Siết chặt quy trình kiểm định & đóng gói Desktop đa nền tảng:** Đảm bảo chứng chỉ kiểm định trên máy Apple Silicon luôn đối chiếu khớp phiên bản và bản dựng mới nhất trước khi đóng dấu phát hành.
 
 ### 🚀 5 Năng Lực Cốt Lõi Trên Mọi Phiên Bản Desktop
 
