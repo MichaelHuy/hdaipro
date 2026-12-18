@@ -2,7 +2,7 @@
 set -euo pipefail
 
 # Bundled offline fallback; release-version.js keeps this aligned with package.json.
-DEFAULT_RELEASE_TAG="v1.0.4"
+DEFAULT_RELEASE_TAG="v1.0.5"
 
 TMP_DIR=""
 cleanup_tmp_dir() {
@@ -40,6 +40,7 @@ select_fastest_release_base() {
   local github_base r2_base r2_speed_file github_speed_file r2_speed github_speed
   github_base="$(github_release_base "$tag")"
   r2_base="${HDAIPRO_RELEASE_DOWNLOAD_BASE:-}"
+  r2_base="${r2_base%/}"
   if [ -z "$r2_base" ]; then
     r2_base="https://releases.vitinhhoangduc.com/desktop/releases/${tag}"
   elif [[ "$r2_base" == https://github.com/* ]]; then
@@ -215,9 +216,11 @@ main() {
   TMP_DIR="$(mktemp -d)"
 
   # Phân giải tag phiên bản bất biến một lần duy nhất (chống lệch phiên bản giữa bộ cài .zip và SHA256SUMS.txt)
+  local CUSTOM_BASE="${HDAIPRO_RELEASE_DOWNLOAD_BASE:-}"
+  CUSTOM_BASE="${CUSTOM_BASE%/}"
   local RELEASE_TAG="${HDAIPRO_VERSION:-}"
   RELEASE_TAG="${RELEASE_TAG#v}"
-  if [ -z "$RELEASE_TAG" ] && [[ "${HDAIPRO_RELEASE_DOWNLOAD_BASE:-}" =~ /releases/(v[0-9]+\.[0-9]+\.[0-9]+(-[0-9A-Za-z._-]+)?)$ ]]; then
+  if [ -z "$RELEASE_TAG" ] && [[ "$CUSTOM_BASE" =~ /releases/(v[0-9]+\.[0-9]+\.[0-9]+(-[0-9A-Za-z._-]+)?)$ ]]; then
     RELEASE_TAG="${BASH_REMATCH[1]#v}"
   fi
   if [ -z "$RELEASE_TAG" ]; then
@@ -274,17 +277,31 @@ main() {
   # Xác thực mã băm toàn vẹn SHA-256 ở chế độ FAIL-CLOSED (bắt buộc thành công trước khi giải nén)
   local ASSET_BASENAME
   ASSET_BASENAME="$(basename "${DOWNLOAD_URL%%\?*}")"
-  local R2_RELEASE_BASE="${HDAIPRO_RELEASE_DOWNLOAD_BASE:-}"
-  if [ -z "$R2_RELEASE_BASE" ] || [[ "$R2_RELEASE_BASE" == https://github.com/* ]]; then
-    R2_RELEASE_BASE="https://releases.vitinhhoangduc.com/desktop/releases/${RELEASE_TAG}"
-  fi
-  local CHECKSUMS_URL="${R2_RELEASE_BASE%/}/SHA256SUMS.txt"
-  if ! curl -fsSL "$CHECKSUMS_URL" -o "$TMP_DIR/SHA256SUMS.txt" 2>/dev/null; then
-    CHECKSUMS_URL="${GITHUB_BASE}/SHA256SUMS.txt"
+  local CHECKSUMS_URL=""
+  if [ -n "$CUSTOM_BASE" ] && [[ "$CUSTOM_BASE" != https://releases.vitinhhoangduc.com/* ]] && [[ "$CUSTOM_BASE" != https://github.com/* ]]; then
+    CHECKSUMS_URL="${CUSTOM_BASE}/SHA256SUMS.txt"
     if ! curl -fsSL "$CHECKSUMS_URL" -o "$TMP_DIR/SHA256SUMS.txt" 2>/dev/null; then
-      echo "❌ LỖI BẢO MẬT (Fail-Closed): Không thể tải bảng mã băm xác thực SHA256SUMS.txt từ R2 hoặc GitHub cho ${RELEASE_TAG}!"
+      echo "❌ LỖI BẢO MẬT (Fail-Closed): Không thể tải bảng mã băm xác thực SHA256SUMS.txt từ nguồn tùy chỉnh ${CUSTOM_BASE}!"
       echo "   Đã dừng cài đặt để bảo vệ thiết bị."
       exit 1
+    fi
+  else
+    local R2_RELEASE_BASE="$CUSTOM_BASE"
+    if [ -z "$R2_RELEASE_BASE" ] || [[ "$R2_RELEASE_BASE" == https://github.com/* ]]; then
+      R2_RELEASE_BASE="https://releases.vitinhhoangduc.com/desktop/releases/${RELEASE_TAG}"
+    fi
+    CHECKSUMS_URL="${R2_RELEASE_BASE}/SHA256SUMS.txt"
+    if ! curl -fsSL "$CHECKSUMS_URL" -o "$TMP_DIR/SHA256SUMS.txt" 2>/dev/null; then
+      local FALLBACK_GITHUB_BASE="$GITHUB_BASE"
+      if [[ "$CUSTOM_BASE" == https://github.com/* ]]; then
+        FALLBACK_GITHUB_BASE="$CUSTOM_BASE"
+      fi
+      CHECKSUMS_URL="${FALLBACK_GITHUB_BASE}/SHA256SUMS.txt"
+      if ! curl -fsSL "$CHECKSUMS_URL" -o "$TMP_DIR/SHA256SUMS.txt" 2>/dev/null; then
+        echo "❌ LỖI BẢO MẬT (Fail-Closed): Không thể tải bảng mã băm xác thực SHA256SUMS.txt từ R2 hoặc GitHub cho ${RELEASE_TAG}!"
+        echo "   Đã dừng cài đặt để bảo vệ thiết bị."
+        exit 1
+      fi
     fi
   fi
 
