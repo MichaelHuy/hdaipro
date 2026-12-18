@@ -6,6 +6,27 @@ Tài liệu này ghi nhận các tính năng mới, cải tiến hiệu năng v�
 
 ---
 
+## [v1.0.5] — 2026-12-18
+
+### ✨ Điểm Mới (Mới)
+
+- **Tải Nhanh Kênh Đôi CDN & Tải Song Song Đa Luồng (Auto-Update + Cài Đặt):** Kích hoạt kênh phân phối tốc độ cao Cloudflare R2 Edge CDN làm nguồn ưu tiên kèm dự phòng GitHub Mirror cho hệ thống tự động cập nhật và trình cài đặt nhanh trên macOS; bổ sung cơ chế tải song song **4 luồng HTTP Range** trong bộ tự động cập nhật macOS và **8 luồng HTTP Range** trong trình cài đặt nhanh (kèm tự nối lại đúng vị trí nếu rớt mạng) để rút ngắn đáng kể thời gian tải bộ cài đặt.
+- **Cổng Tải Xuống Kênh Đôi & Khởi Tạo Dự Án Trực Tiếp Qua Liên Kết Trợ Lý AI (`0 Credit`):** Bảng tải xuống và hộp thoại đối chiếu mã băm `SHA-256` đồng bộ song song 2 đường dẫn tải (CDN tốc độ cao + GitHub Mirror) cho cả **4 nền tảng** (**macOS Apple Silicon**, **macOS Intel**, **Windows 10/11**, **Linux `.deb` / `.AppImage`**); nút liên kết Trợ Lý AI ngay từ màn hình Tạo mới tạo liên kết `hdaipro://` chế độ khởi tạo giúp trợ lý AI cục bộ nhận diện chính xác phân hệ đang mở và hướng dẫn dựng video từ chủ đề, kịch bản hoặc đường link.
+- **Tự Động Lưu Bản Nháp & Chế Độ Trợ Lý AI Phân Tích Trước Khi Sửa (`0 Credit`):** Khi sao chép liên kết chia sẻ `hdaipro://` từ các xưởng dựng video, ứng dụng tự động lưu đầy đủ các bước đang chỉnh sửa chưa lưu để trợ lý AI đọc đúng trạng thái mới nhất; đồng thời bổ sung quy trình **Phân Tích & Tư Vấn Trước Khi Sửa** (đọc kiểm định 3 cổng và đề xuất 3–5 phương án nâng cấp để bạn chọn trước khi áp dụng) cùng thông báo hướng dẫn kết nối nhanh 1 chạm khi chưa ghép nối trợ lý AI.
+- **Nhận Kịch Bản Video Bán Hàng Từ Web Qua Liên Kết Sâu & Bảng Nhớ Tạm (`0 Credit`):** Hỗ trợ mở thẳng kịch bản sản phẩm từ trang xu hướng trên web về xưởng Video Bán Hàng qua liên kết `hdaipro://` hoặc tự động nhận diện an toàn đúng định dạng mã kịch bản `TP-XXXXXX` trong bảng nhớ tạm (chỉ lọc đúng mã kịch bản, không chuyển tiếp nội dung khác) để khôi phục nhanh vào bảng phân cảnh với `0 Credit`.
+
+### 🛠️ Đã Sửa
+
+- **Nạp ổn định danh mục giọng đọc Vbee trong ứng dụng Desktop (`file://`):** Chuẩn hóa đường dẫn gọi danh mục giọng đọc và hàng đợi tải song song khi chạy ứng dụng đóng gói cục bộ, đảm bảo danh sách giọng đọc và hệ số điểm hiển thị chính xác.
+- **Chống nhiễu báo cáo khi tiến trình GPU Chromium tự phục hồi:** Phân loại đúng mã thoát khôi phục ngữ cảnh đồ họa (`exitCode 34`) và kiểm soát ngưỡng lặp sự cố để giữ cảnh xem trước Video Studio ổn định, không gửi cảnh báo sai khi kết xuất lâu.
+- **Chuẩn hóa nhận diện chế độ vận hành trong gói ứng dụng:** Đảm bảo gói ứng dụng phát hành luôn chạy ở chế độ sản xuất (`production`) và định vị chính xác tài nguyên đóng gói kèm bộ lọc bảo vệ lỗi đầu cuối.
+- **Khóa chặt kiểm tra mã băm `SHA256SUMS.txt` theo chế độ Fail-Closed:** Ngăn chặn rơi ngược sang nguồn từ xa khi kiểm chứng gói cài đặt từ nguồn tùy chỉnh hoặc cục bộ không có bảng mã băm hợp lệ.
+
+### 🔄 Thay Đổi
+
+- **Rút gọn thời gian dò tốc độ kênh tải:** Ưu tiên chuyển thẳng sang CDN chính khi tốc độ đạt ngưỡng ổn định và lưu đệm ngắn hạn trạng thái kết nối để màn hình tải xuống phản hồi tức thì.
+- **Siết chặt quy trình kiểm định & đóng gói Desktop đa nền tảng:** Đảm bảo chứng chỉ kiểm định trên máy Apple Silicon luôn đối chiếu khớp phiên bản và bản dựng mới nhất trước khi đóng dấu phát hành.
+
 ## [v1.0.4] — 2026-12-16
 
 ### ✨ Điểm Mới Nổi Bật Trong Bản Cập Nhật v1.0.4
